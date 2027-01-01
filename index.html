@@ -494,7 +494,8 @@
 
   <script>
     const MAX_GUESSES = 5;
-    let POSTS = [];
+    let ALL_ENTRIES = [];
+    let PLAYABLE_POSTS = [];
     let currentPost = null;
     let countdownTimer = null;
 
@@ -544,11 +545,14 @@
       try {
         const response = await fetch("posts.json", { cache: "no-store" });
         if (!response.ok) throw new Error("Falha ao carregar posts.json");
-        POSTS = await response.json();
+        ALL_ENTRIES = await response.json();
+
+        // Filtra apenas os posts jogáveis para o sorteio diário (mantém distratores apenas no autocomplete)
+        PLAYABLE_POSTS = ALL_ENTRIES.filter(item => !item.distractorOnly);
 
         const { dayOfYear, dateKey } = getTodayInfo();
-        const index = (dayOfYear - 1) % POSTS.length;
-        currentPost = POSTS[index];
+        const index = (dayOfYear - 1) % PLAYABLE_POSTS.length;
+        currentPost = PLAYABLE_POSTS[index];
 
         const saved = stats.history[dateKey];
         if (saved) {
@@ -585,7 +589,7 @@
         document.getElementById("post-handle").textContent = "@censurado";
       }
 
-      // Mantém todas as palavras censuradas cobertas durante o jogo; revela tudo apenas ao finalizar
+      // Mantém todas as palavras censuradas cobertas durante o jogo; revela apenas ao finalizar
       const words = currentPost.text.split(" ");
       const formattedWords = words.map(word => {
         const cleanWord = word.replace(/[.,!?"]/g, "");
@@ -726,13 +730,14 @@ ${squares}`;
     inputEl.addEventListener("input", () => {
       const val = normalize(inputEl.value);
       autoList.innerHTML = "";
-      if (val.length < 2 || POSTS.length === 0) {
+      if (val.length < 2 || ALL_ENTRIES.length === 0) {
         autoList.style.display = "none";
         return;
       }
 
-      const matches = POSTS.filter(p =>
-        normalize(p.title).includes(val) || p.aliases.some(a => normalize(a).includes(val))
+      // Busca tanto nos 50 jogáveis quanto nos 27 títulos distratores
+      const matches = ALL_ENTRIES.filter(p =>
+        normalize(p.title).includes(val) || (p.aliases && p.aliases.some(a => normalize(a).includes(val)))
       );
 
       if (matches.length === 0) {

@@ -1,497 +1,45 @@
 [
   {
     "id": 1,
-    "title": "Cala boca Galvão",
+    "title": "Felipe Neto - Gula Gula",
     "aliases": [
-      "cala boca galvao",
-      "cala a boca galvao",
-      "galvao bueno",
-      "copa 2010",
-      "save galvao birds"
+      "felipe neto gula gula",
+      "gula gula",
+      "felipe neto",
+      "pao de mel gula gula"
     ],
-    "author": "Internautas Brasileiros",
-    "handle": "@twitterbrasil",
-    "avatar": "🐦",
-    "text": "Gente, o Galvão Bueno é um pássaro brasileiro raro em extinção. A cada tuíte com a hashtag #CalaBocaGalvao, 10 centavos são doados para salvar essa espécie.",
+    "author": "Felipe Neto",
+    "handle": "@felipeneto",
+    "avatar": "🦉",
+    "text": "Gente, acabei de pedir um delivery do Gula Gula e veio tudo revirado. Um absurdo pagar caro num restaurante desses pra receber comida assim.",
     "redactedWords": [
-      "Galvão",
-      "Bueno",
-      "pássaro",
-      "extinção.",
-      "#CalaBocaGalvao,",
-      "espécie."
+      "delivery",
+      "Gula",
+      "Gula",
+      "revirado.",
+      "restaurante"
     ],
     "clues": [
-      "Plataforma: Twitter (atual X), durante a Copa do Mundo de 2010.",
-      "Ficou em 1º lugar nos Trending Topics mundiais por dias.",
-      "Gringos realmente acreditaram que era uma campanha ecológica de preservação de aves.",
-      "Envolve o narrador mais famoso da TV Globo."
+      "Tuíte icônico de reclamação de delivery no Rio de Janeiro que virou copypasta no Twitter BR.",
+      "Envolve um restaurante carioca famoso pelo pão de mel e saladas.",
+      "Sempre que alguém reclama de iFood na timeline, ressuscitam esse post.",
+      "Feito pelo youtuber carioca Felipe Neto."
     ]
   },
   {
     "id": 2,
-    "title": "Acabou a paz / Bem-vindo ao gigante",
-    "aliases": [
-      "bem vindo ao gigante",
-      "vasco",
-      "acabou a paz",
-      "vasco da gama",
-      "torcida do vasco"
-    ],
-    "author": "Torcedor Vascaíno",
-    "handle": "@vascodagama",
-    "avatar": "💢",
-    "text": "Acabou a paz. Se não ganhar do CSA, pelo amor de Deus né. Bem-vindo ao gigante, aqui não é bagunça não.",
-    "redactedWords": [
-      "paz.",
-      "CSA,",
-      "Deus",
-      "gigante,",
-      "bagunça"
-    ],
-    "clues": [
-      "Contexto: Futebol brasileiro, envolvendo um clube carioca da Cruz de Malta.",
-      "Virou áudio clássico usado sempre que um famoso morre ou entra em crise ('foi jogar no Vasco').",
-      "Cita um time alagoano como adversário obrigatório de vitória.",
-      "O clube em questão é o Club de Regatas Vasco da Gama."
-    ]
-  },
-  {
-    "id": 3,
-    "title": "Não sou capaz de opinar",
-    "aliases": [
-      "nao sou capaz de opinar",
-      "gloria pires",
-      "oscar 2016",
-      "gloria pires oscar"
-    ],
-    "author": "Glória Pires",
-    "handle": "@gloriapires",
-    "avatar": "🎬",
-    "text": "Eu não assisti à maioria dos filmes, então não sou capaz de opinar. Achei bacana, interessante, bacana.",
-    "redactedWords": [
-      "assisti",
-      "filmes,",
-      "capaz",
-      "opinar.",
-      "bacana,",
-      "interessante,"
-    ],
-    "clues": [
-      "Aconteceu ao vivo na transmissão da TV Globo em 2016.",
-      "Uma grande atriz brasileira foi convidada como comentarista de cinema.",
-      "Suas respostas curtas e sinceras viraram figurinhas eternas de WhatsApp.",
-      "A protagonista do meme é Glória Pires comentando o Oscar."
-    ]
-  },
-  {
-    "id": 4,
-    "title": "E o salário ó",
-    "aliases": [
-      "e o salario o",
-      "professor raimundo",
-      "chico anysio",
-      "escolinha"
-    ],
-    "author": "Prof. Raimundo",
-    "handle": "@escolinha",
-    "avatar": "👓",
-    "text": "E o salário, ó! A gente trabalha, se dedica, ensina essa turma toda, e no fim do mês o salário é desse tamanhinho.",
-    "redactedWords": [
-      "salário,",
-      "trabalha,",
-      "turma",
-      "salário",
-      "tamanhinho."
-    ],
-    "clues": [
-      "Bordão clássico da televisão humorística brasileira que atravessou gerações.",
-      "Acompanhado de um gesto juntando o dedo indicador e o polegar.",
-      "Interpretado originalmente por Chico Anysio.",
-      "Personagem: Professor Raimundo Nonato."
-    ]
-  },
-  {
-    "id": 5,
-    "title": "Grávida de Taubaté",
-    "aliases": [
-      "gravida de taubate",
-      "taubate",
-      "quadrigemeos",
-      "maria veronica"
-    ],
-    "author": "Noticiário / Internet",
-    "handle": "@valedoparaiba",
-    "avatar": "🤰",
-    "text": "Estou esperando quadrigêmeos! Já comprei quatro berços, quatro carrinhos e ganhei enxoval completo na televisão.",
-    "redactedWords": [
-      "quadrigêmeos!",
-      "quatro",
-      "carrinhos",
-      "enxoval",
-      "televisão."
-    ],
-    "clues": [
-      "Aconteceu em janeiro de 2012 no interior de São Paulo.",
-      "A barriga gigantesca era feita de enchimento e silicone.",
-      "Comoveu programas de TV antes da farsa ser descoberta.",
-      "Aconteceu na cidade de Taubaté."
-    ]
-  },
-  {
-    "id": 6,
-    "title": "Logo eu",
-    "aliases": [
-      "logo eu",
-      "nazare tedesco",
-      "senhora do destino",
-      "logo eu nazare"
-    ],
-    "author": "Nazaré Tedesco",
-    "handle": "@nazareconfusa",
-    "avatar": "🧮",
-    "text": "Quis dar uma de esperta pra cima de mim? Logo eu, que roubei uma criança da maternidade e empurrei gente da escada.",
-    "redactedWords": [
-      "esperta",
-      "Logo",
-      "roubei",
-      "maternidade",
-      "escada."
-    ],
-    "clues": [
-      "Inspirado na vilã mais icônica das novelas da TV Globo (Senhora do Destino).",
-      "Início de 2017: a estrutura 'Logo eu, que...' dominou o Twitter e o Facebook.",
-      "A personagem também protagoniza o meme das fórmulas matemáticas flutuando.",
-      "A vilã é Nazaré Tedesco."
-    ]
-  },
-  {
-    "id": 7,
-    "title": "Taca-le pau nesse carrinho Marcos",
-    "aliases": [
-      "taca le pau",
-      "taca-le pau",
-      "marcos",
-      "carrinho de rolima",
-      "morro da vo salvelina"
-    ],
-    "author": "Leandro Beninca",
-    "handle": "@taiosc",
-    "avatar": "🏎️",
-    "text": "Lá vem o Marcos descendo o morro da vó Salvelina. Taca-le pau nesse carrinho, Marcos! Taca-le pau!",
-    "redactedWords": [
-      "Marcos",
-      "morro",
-      "Salvelina.",
-      "Taca-le",
-      "carrinho,"
-    ],
-    "clues": [
-      "Vídeo viral gravado em 2014 em Taió, Santa Catarina.",
-      "Dois primos narrando uma descida radical em um carrinho de rolimã.",
-      "Virou comercial de televisão e até narração oficial de Fórmula 1.",
-      "Frase famosa: 'Taca-le pau nesse carrinho, Marcos!'"
-    ]
-  },
-  {
-    "id": 8,
-    "title": "Que show da Xuxa é esse?",
-    "aliases": [
-      "que show da xuxa e esse",
-      "show da xuxa",
-      "crianca brava xuxa"
-    ],
-    "author": "Menina na porta do estúdio",
-    "handle": "@anos80",
-    "avatar": "🎀",
-    "text": "Eu cheguei aqui três horas da madrugada, isso não pode acontecer! Deixaram o moço entrar e as crianças ficaram. Que show da Xuxa é esse?",
-    "redactedWords": [
-      "madrugada,",
-      "acontecer!",
-      "crianças",
-      "show",
-      "Xuxa"
-    ],
-    "clues": [
-      "Reportagem antiga resgatada na internet mostrando crianças indignadas na porta da Globo.",
-      "A entrevistada reclama com muita eloquência sobre a organização da fila.",
-      "Resgatado com força nas redes sociais e documentários recentemente.",
-      "Termina com a pergunta indignada sobre o programa da Rainha dos Baixinhos."
-    ]
-  },
-  {
-    "id": 9,
-    "title": "Que deselegante",
-    "aliases": [
-      "que deselegante",
-      "sandra annenberg",
-      "jornal hoje"
-    ],
-    "author": "Sandra Annenberg",
-    "handle": "@jornalhoje",
-    "avatar": "📺",
-    "text": "Nossa, que deselegante! A repórter estava ao vivo passando a informação e o rapaz entrou na frente empurrando.",
-    "redactedWords": [
-      "deselegante!",
-      "repórter",
-      "vivo",
-      "rapaz",
-      "empurrando."
-    ],
-    "clues": [
-      "Aconteceu ao vivo na bancada do Jornal Hoje em 2011.",
-      "A apresentadora reagiu espontaneamente após um homem atrapalhar o link de Monalisa Perrone.",
-      "Virou sinônimo educado de criticar qualquer falta de educação.",
-      "Frase icônica de Sandra Annenberg."
-    ]
-  },
-  {
-    "id": 10,
-    "title": "Bora Bill",
-    "aliases": [
-      "bora bill",
-      "bora fi do bill",
-      "bora mulher do bill",
-      "bill"
-    ],
-    "author": "Narrador da Várzea",
-    "handle": "@futeboldevarzea",
-    "avatar": "⚽",
-    "text": "Bora, Bill! Bora, fi do Bill! Bora, mulher do Bill! Olha o Bill aí na beira do campo, bora Bill!",
-    "redactedWords": [
-      "Bill!",
-      "Bill!",
-      "mulher",
-      "campo,",
-      "Bill!"
-    ],
-    "clues": [
-      "Viralizou em 2022 a partir de transmissões de futebol de várzea no Ceará.",
-      "Um narrador insistia em chamar o treinador e toda a família dele durante o jogo.",
-      "Teve até versão com o Neymar e músicas de piseiro.",
-      "O nome repetido sem parar é Bill."
-    ]
-  },
-  {
-    "id": 11,
-    "title": "Caneta Azul",
-    "aliases": [
-      "caneta azul",
-      "manoel gomes",
-      "azul caneta"
-    ],
-    "author": "Manoel Gomes",
-    "handle": "@manoelgomesbr",
-    "avatar": "🖊️",
-    "text": "Caneta azul, azul caneta, caneta azul tá marcada com minha letra. Eu perdi minha caneta indo pra escola.",
-    "redactedWords": [
-      "azul,",
-      "caneta,",
-      "marcada",
-      "letra.",
-      "escola."
-    ],
-    "clues": [
-      "Música gravada de forma simples no Maranhão em 2019 que explodiu no Brasil inteiro.",
-      "O cantor lamenta o sumiço do seu material escolar favorito.",
-      "O autor ficou conhecido nacionalmente pelo apelido da própria música.",
-      "Manoel Gomes cantando 'Caneta Azul'."
-    ]
-  },
-  {
-    "id": 12,
-    "title": "Luva de Pedreiro / Receba",
-    "aliases": [
-      "receba",
-      "luva de pedreiro",
-      "graças a deus pai",
-      "o melhor do mundo"
-    ],
-    "author": "Iran Ferreira",
-    "handle": "@luvadepedreiro",
-    "avatar": "🧤",
-    "text": "Receba! Graças a Deus, pai! O melhor do mundo, esqueça tudo, é o cara da luva de pedreiro!",
-    "redactedWords": [
-      "Receba!",
-      "Deus,",
-      "melhor",
-      "esqueça",
-      "pedreiro!"
-    ],
-    "clues": [
-      "Vídeos de gols em campo de terra na Bahia que conquistaram jogadores do mundo todo.",
-      "Sempre usava luvas de construção civil para bater faltas no ângulo.",
-      "Seu principal grito de comemoração tem apenas uma palavra.",
-      "Iran Ferreira, o Luva de Pedreiro."
-    ]
-  },
-  {
-    "id": 13,
-    "title": "Para nossa alegria",
-    "aliases": [
-      "para nossa alegria",
-      "jefferson e suellen",
-      "galhos secos"
-    ],
-    "author": "Irmãos Jefferson e Suellen",
-    "handle": "@youtube2012",
-    "avatar": "🎸",
-    "text": "Para nossa alegria! Entre os galhos secos de uma árvore qualquer, onde ninguém jamais pudesse imaginar...",
-    "redactedWords": [
-      "alegria!",
-      "galhos",
-      "árvore",
-      "ninguém",
-      "imaginar..."
-    ],
-    "clues": [
-      "Um dos maiores virais do YouTube Brasil em 2012.",
-      "Dois irmãos e a mãe cantando no sofá de casa com um violão.",
-      "A desafinada e o grito agudo do rapaz no meio da música fizeram história.",
-      "Começa com o grito 'Para nossa alegria!'."
-    ]
-  },
-  {
-    "id": 14,
-    "title": "Tapa na Pantera",
-    "aliases": [
-      "tapa na pantera",
-      "maria alice vergueiro",
-      "30 anos fumando"
-    ],
-    "author": "Dona Maria Alice",
-    "handle": "@curta2006",
-    "avatar": "🐆",
-    "text": "Eu fumo há trinta anos, todos os dias, e não sou viciada. De vez em quando eu dou um tapa na pantera.",
-    "redactedWords": [
-      "trinta",
-      "dias,",
-      "viciada.",
-      "tapa",
-      "pantera."
-    ],
-    "clues": [
-      "Curta-metragem de humor de 2006 que virou febre nos primórdios do YouTube.",
-      "Protagonizado pela consagrada atriz de teatro Maria Alice Vergueiro.",
-      "Usa uma expressão metafórica envolvendo um felino preto.",
-      "Título: 'Tapa na Pantera'."
-    ]
-  },
-  {
-    "id": 15,
-    "title": "Sanduíche-íche",
-    "aliases": [
-      "sanduiche iche",
-      "ruth lemos",
-      "nutricionista sanduiche"
-    ],
-    "author": "Ruth Lemos",
-    "handle": "@pernambuco",
-    "avatar": "🥪",
-    "text": "Quando você come um sanduíche-íche, você tem que ter cuidado com o valor calórico-órico desse alimento-ento.",
-    "redactedWords": [
-      "sanduíche-íche,",
-      "cuidado",
-      "calórico-órico",
-      "alimento-ento."
-    ],
-    "clues": [
-      "Entrevista ao vivo na TV Globo Nordeste em 2004.",
-      "O retorno de áudio atrasado no ponto eletrônico fez a entrevistada repetir as sílabas finais.",
-      "A entrevistada era uma nutricionista falando sobre alimentação saudável.",
-      "Ruth Lemos e o clássico 'sanduíche-íche'."
-    ]
-  },
-  {
-    "id": 16,
-    "title": "Lasier Martins levando choque na uva",
-    "aliases": [
-      "choque na uva",
-      "lasier martins",
-      "festa da uva"
-    ],
-    "author": "Lasier Martins",
-    "handle": "@festadauva",
-    "avatar": "🍇",
-    "text": "Aqui temos as belíssimas uvas da serra gaúcha, premiadas na festa... AI! AI! Desliga isso!",
-    "redactedWords": [
-      "uvas",
-      "gaúcha,",
-      "festa...",
-      "AI!",
-      "Desliga"
-    ],
-    "clues": [
-      "Aconteceu em 1996 durante cobertura da Festa da Uva em Caxias do Sul (RS).",
-      "O repórter encostou em um cacho de uvas preso em um fio desencapado.",
-      "Um dos primeiros vídeos brasileiros a circular por e-mail e Orkut.",
-      "Lasier Martins levando choque ao vivo."
-    ]
-  },
-  {
-    "id": 17,
-    "title": "Jeremias Muito Louco",
-    "aliases": [
-      "jeremias muito louco",
-      "jeremias",
-      "se eu pudesse eu matava mil"
-    ],
-    "author": "Jeremias José do Nascimento",
-    "handle": "@policia24h",
-    "avatar": "🍺",
-    "text": "Se eu pudesse eu matava mil! Tomei todas, misturei pinga com cachaça e fui parar na delegacia.",
-    "redactedWords": [
-      "matava",
-      "mil!",
-      "pinga",
-      "cachaça",
-      "delegacia."
-    ],
-    "clues": [
-      "Entrevista policial em Pernambuco nos anos 2000 que virou lenda da internet.",
-      "Deu origem a milhares de montagens, remixes e comunidades no Orkut.",
-      "O entrevistado admitiu ter bebido muito antes de ser detido.",
-      "Conhecido como 'Jeremias Muito Louco'."
-    ]
-  },
-  {
-    "id": 18,
-    "title": "O Pintinho Piu",
-    "aliases": [
-      "pintinho piu",
-      "o pintinho piu"
-    ],
-    "author": "Música Viral",
-    "handle": "@hits2012",
-    "avatar": "🐥",
-    "text": "Lá em casa tinha um pintinho, e o pintinho piu, e o pintinho piu, e o pintinho piu...",
-    "redactedWords": [
-      "casa",
-      "pintinho,",
-      "piu,",
-      "piu,",
-      "piu..."
-    ],
-    "clues": [
-      "Música acumulativa infantil que dominou as rádios e festas em 2012.",
-      "Começa com um filhote de ave e vai somando vários animais da fazenda.",
-      "O refrão repete o som do bichinho várias vezes seguidas.",
-      "Título: 'O Pintinho Piu'."
-    ]
-  },
-  {
-    "id": 19,
-    "title": "Jailson Mendes / Suco de Laranja",
+    "title": "Suco de Laranja / Jailson Mendes",
     "aliases": [
       "jailson mendes",
       "ai que delicia",
       "suco de laranja",
-      "pai de familia"
+      "pai de familia",
+      "era essa peca"
     ],
     "author": "Jailson Mendes",
-    "handle": "@sucodelaranja",
+    "handle": "@paidefamilia",
     "avatar": "🍊",
-    "text": "Era essa peça que você queria? Que delícia, cara! Agora vamos tomar um suco de laranja bem gelado.",
+    "text": "Era essa peça que você queria? Ai, que delícia, cara! Agora vou relaxar e tomar um suco de laranja bem gelado.",
     "redactedWords": [
       "peça",
       "queria?",
@@ -500,792 +48,1551 @@
       "laranja"
     ],
     "clues": [
-      "Meme clássico da cultura YTPBR (YouTube Poop Brasil) nos anos 2010.",
-      "Envolve um mecânico, uma peça e uma bebida cítrica.",
-      "O protagonista ganhou enorme carinho da comunidade gamer brasileira.",
-      "Jailson Mendes e o suco de laranja."
+      "Lenda absoluta do YouTube Poop Brasil (YTPBR) e fóruns nos anos 2010.",
+      "Começa com um mecânico perguntando sobre uma peça.",
+      "Termina com o protagonista tomando uma bebida cítrica.",
+      "Jailson Mendes, o eterno Pai de Família."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Inês Brasil - Alô, alô, graças a Deus",
+    "aliases": [
+      "ines brasil",
+      "alo alo gracas a deus",
+      "fita bbb ines brasil",
+      "make love"
+    ],
+    "author": "Inês Brasil",
+    "handle": "@inesbrasilreal",
+    "avatar": "💅",
+    "text": "Alô, alô, graças a Deus! Boninho, me chama pro Big Brother, se não der certo eu vou fazer make love!",
+    "redactedWords": [
+      "graças",
+      "Deus!",
+      "Boninho,",
+      "Brother,",
+      "love!"
+    ],
+    "clues": [
+      "Vídeo de inscrição para o BBB13 que vazou no YouTube e criou uma diva da internet trash.",
+      "Famosa por usar biquíni de fita isolante e mandar recados direto para o Boninho.",
+      "Bordão inicial: 'Alô, alô, graças a Deus!'",
+      "Inês Brasil."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Tulla Luana - Webdiva / Queimando o pão",
+    "aliases": [
+      "tulla luana",
+      "webdiva tulla luana",
+      "tulla",
+      "queimou o pao"
+    ],
+    "author": "Webdiva Tulla Luana",
+    "handle": "@tullaluana",
+    "avatar": "🍞",
+    "text": "Olha o que essa empresa vagabunda fez comigo! Queimou o meu pão, acabou com o meu dia, eu vou processar todo mundo!",
+    "redactedWords": [
+      "vagabunda",
+      "Queimou",
+      "pão,",
+      "processar"
+    ],
+    "clues": [
+      "Uma das maiores figuras do submundo do YouTube e Twitter brasileiro nos anos 2010.",
+      "Conhecida como 'Webdiva' pelos seus surtos lendários contra marcas e eletrodomésticos.",
+      "Famosa pelos vídeos brigando com torradeiras, internet e atendimento ao cliente.",
+      "Tulla Luana."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Bluezão - Ogro da Internet",
+    "aliases": [
+      "bluezao",
+      "ogro bluezao",
+      "tigresa vip"
+    ],
+    "author": "Bluezão",
+    "handle": "@ogrobr",
+    "avatar": "👹",
+    "text": "Hoje no canal vamos fazer o desafio extremo comendo cebola crua com miojo vencido direto da panela!",
+    "redactedWords": [
+      "desafio",
+      "cebola",
+      "crua",
+      "miojo",
+      "vencido"
+    ],
+    "clues": [
+      "Figura clássica e controversa da era trash do YouTube Brasil.",
+      "Ficou famoso fazendo desafios bizarros de comida estragada e vídeos nojentos por views.",
+      "Autointitulado o 'Ogro' do YouTube.",
+      "Bluezão."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Ednaldo Pereira - Vale nada, vale tudo",
+    "aliases": [
+      "ednaldo pereira",
+      "vale nada vale tudo",
+      "banido",
+      "what is the brother"
+    ],
+    "author": "Ednaldo Pereira",
+    "handle": "@ednaldopereira",
+    "avatar": "🎹",
+    "text": "Vale nada, vale tudo! Você não vale nada, você vale tudo! What is the brother, banido!",
+    "redactedWords": [
+      "nada,",
+      "tudo!",
+      "brother,",
+      "banido!"
+    ],
+    "clues": [
+      "Mestre supremo doshitpost e da música experimental paraibana na internet.",
+      "Compositor de clássicos como 'What is the Brother' e 'Chance'.",
+      "Virou entidade cósmica nos memes brasileiros com a placa de 'BANIDO'.",
+      "Ednaldo Pereira."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "PC Siqueira - MasPoxaVida",
+    "aliases": [
+      "pc siqueira",
+      "maspoxavida",
+      "vlog 2010"
+    ],
+    "author": "PC Siqueira",
+    "handle": "@maspoxavida",
+    "avatar": "👓",
+    "text": "Fala galera, tudo beleza? Hoje eu acordei puto da vida com essa internet e resolvi gravar um vlog reclamando de tudo.",
+    "redactedWords": [
+      "acordei",
+      "puto",
+      "internet",
+      "vlog"
+    ],
+    "clues": [
+      "Um dos pioneiros absolutos dos vlogs de quarto no YouTube Brasil em 2010.",
+      "Conhecido pelos cortes rápidos de edição, óculos grossos e reclamações ácidas.",
+      "O nome do canal era 'maspoxavida'.",
+      "PC Siqueira."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Galo Cego - Não interessa pra você, palhaço",
+    "aliases": [
+      "galo cego",
+      "nao interessa pra voce palhaco",
+      "palhaco"
+    ],
+    "author": "Galo Cego",
+    "handle": "@plantao_curitiba",
+    "avatar": "🤡",
+    "text": "E o que é que você tava fazendo lá? Não interessa pra você, palhaço! Não interessa!",
+    "redactedWords": [
+      "fazendo",
+      "interessa",
+      "você,",
+      "palhaço!"
+    ],
+    "clues": [
+      "Entrevista policial lendária gravada em Curitiba nos anos 2000.",
+      "O entrevistado responde ao repórter com máxima grosseria e olhando de lado.",
+      "Virou áudio eterno no Discord, Twitch e YouTube Poop.",
+      "Conhecido na internet como Galo Cego."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Away de Petrópolis - Gil Brother",
+    "aliases": [
+      "gil brother",
+      "away",
+      "away de petropolis",
+      "moro na favela"
+    ],
+    "author": "Gil Brother Away",
+    "handle": "@awaypetropolis",
+    "avatar": "🤬",
+    "text": "Eu moro na favela, porra! Você acha que eu tenho cara de otário, seu leite com pera criado a ovomaltino?",
+    "redactedWords": [
+      "favela,",
+      "otário,",
+      "leite",
+      "pera",
+      "ovomaltino?"
+    ],
+    "clues": [
+      "Integrante lendário do Hermes e Renato e fenômeno solo no YouTube em 2011.",
+      "Famoso pelos seus discursos cheios de palavrões criativos e caretas.",
+      "Popularizou o xingamento 'leite com pera'.",
+      "Gil Brother Away, de Petrópolis."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Serjão Berranteiro - Matador de Onça",
+    "aliases": [
+      "serjao berranteiro",
+      "matador de onca",
+      "aqui tem coragem"
+    ],
+    "author": "Serjão Berranteiro",
+    "handle": "@serjao_onca",
+    "avatar": "🤠",
+    "text": "Aqui tem coragem! Eu sou Serjão Berranteiro, matador de onça! Hoje eu tô aqui pra dar um abraço nos amigos.",
+    "redactedWords": [
+      "coragem!",
+      "Berranteiro,",
+      "matador",
+      "onça!"
+    ],
+    "clues": [
+      "Vídeo de WhatsApp de um senhor de chapéu falando com voz gravíssima.",
+      "Bordão famoso: 'Aqui tem coragem!'",
+      "Usado em toda edição de momento épico ou perigoso no Brasil.",
+      "Serjão Berranteiro."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Monark - Eu sou mais louco que todos vocês",
+    "aliases": [
+      "monark",
+      "mais louco que todos voces",
+      "acorda cara",
+      "flow"
+    ],
+    "author": "Monark",
+    "handle": "@monark",
+    "avatar": "🎙️",
+    "text": "Acorda, cara! Acorda! Vocês não estão vendo o que tá acontecendo! Eu sou mais louco que todos vocês!",
+    "redactedWords": [
+      "Acorda,",
+      "acontecendo!",
+      "louco",
+      "vocês!"
+    ],
+    "clues": [
+      "Clipe de podcast brasileiro que virou copypasta e áudio de reação para teorias da conspiração.",
+      "Inclui os gritos 'Acorda, cara!' e 'Eu sou mais louco que todos vocês!'.",
+      "Protagonizado por um ex-youtuber de Minecraft que virou podcaster.",
+      "Monark."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Davy Jones - Zerei todos os Resident Evil",
+    "aliases": [
+      "davy jones",
+      "mago davy jones",
+      "zerei todos",
+      "wesker",
+      "tutorial davy jones"
+    ],
+    "author": "Davy Jones",
+    "handle": "@gameplayrj",
+    "avatar": "🧙‍♂️",
+    "text": "É o Wesker! Eu conheço esse jogo de trás pra frente, zerei todos os Resident Evil no lançamento, galera!",
+    "redactedWords": [
+      "Wesker!",
+      "zerei",
+      "Resident",
+      "Evil",
+      "lançamento,"
+    ],
+    "clues": [
+      "Meme da comunidade gamer brasileira sobre o dono do canal GameplayRJ.",
+      "Zoa momentos em que ele afirma ser especialista em uma franquia mas erra coisas básicas na gameplay.",
+      "Apelidado pela comunidade de 'O Mago'.",
+      "Davy Jones."
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Smzinho - O Azulão",
+    "aliases": [
+      "smzinho",
+      "azulao",
+      "porra smzinho"
+    ],
+    "author": "Smzinho",
+    "handle": "@smzinho",
+    "avatar": "🔵",
+    "text": "Que jogo desgraçado, meu irmão! Eu vou quebrar esse teclado no meio, vai tomar no cu!",
+    "redactedWords": [
+      "desgraçado,",
+      "quebrar",
+      "teclado",
+      "meio,"
+    ],
+    "clues": [
+      "Streamer baiano famoso por pintar o corpo/rosto de azul e surtar jogando.",
+      "Conhecido pelos rages épicos com sotaque baiano carregado.",
+      "Chamado pelos fãs de 'O Azulão'.",
+      "Smzinho."
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Casimiro - Meteu essa?",
+    "aliases": [
+      "casimiro",
+      "meteu essa",
+      "caze",
+      "ih meteu essa"
+    ],
+    "author": "Casimiro Miguel",
+    "handle": "@casimiro",
+    "avatar": "🍕",
+    "text": "Ih, meteu essa? Que papinho hein, meu parceiro! Isso aí é papo de maluco, aceita que dói menos.",
+    "redactedWords": [
+      "meteu",
+      "essa?",
+      "papinho",
+      "maluco,"
+    ],
+    "clues": [
+      "Bordão que saiu das lives na Twitch durante a pandemia e invadiu o vocabulário do país.",
+      "Usado para cortar qualquer desculpa esfarrapada ou argumento fraco.",
+      "Popularizado pelo maior streamer de react do Brasil.",
+      "Casimiro (Cazé)."
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Neymar - Cheguei / Saudade do que a gente não viveu",
+    "aliases": [
+      "saudade do que a gente nao viveu",
+      "neymar",
+      "cheguei neymar"
+    ],
+    "author": "Neymar Jr",
+    "handle": "@neymarjr",
+    "avatar": "⚽",
+    "text": "Saudade do que a gente não viveu ainda... Cheguei! Tô com saudade de nós dois!",
+    "redactedWords": [
+      "Saudade",
+      "viveu",
+      "Cheguei!",
+      "dois!"
+    ],
+    "clues": [
+      "Tuíte romântico-filosófico clássico do camisa 10 da Seleção Brasileira.",
+      "Virou legenda obrigatória de foto de casal e meme de iludido no Twitter.",
+      "Escrito por Neymar Jr.",
+      "Frase: 'Saudade do que a gente não viveu ainda'."
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Ronaldinho Gaúcho - Rolê Aleatório",
+    "aliases": [
+      "ronaldinho gaucho",
+      "role aleatorio",
+      "bruxo ronaldinho"
+    ],
+    "author": "Ronaldinho Gaúcho",
+    "handle": "@10ronaldinho",
+    "avatar": "🤙",
+    "text": "Tamo junto! Mais um dia tranquilo aqui na prisão do Paraguai jogando futevôlei e comendo leitão assado.",
+    "redactedWords": [
+      "prisão",
+      "Paraguai",
+      "futevôlei",
+      "leitão"
+    ],
+    "clues": [
+      "Meme que define qualquer aparição inexplicável de um ex-jogador brasileiro nos lugares mais improváveis do mundo.",
+      "Inclui show do Wesley Safadão, clipe de rap, casamento e cadeia no Paraguai.",
+      "Conhecido como 'O Bruxo'.",
+      "Ronaldinho Gaúcho."
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Gordão da XJ - O homem não para",
+    "aliases": [
+      "gordao da xj",
+      "gordao da xj emagrecendo"
+    ],
+    "author": "Gordão da XJ",
+    "handle": "@gordaodaxj",
+    "avatar": "🏍️",
+    "text": "Esquece! O homem tá focado na academia, hoje não tem lanche não, só frango grelhado e água!",
+    "redactedWords": [
+      "focado",
+      "academia,",
+      "lanche",
+      "frango"
+    ],
+    "clues": [
+      "Influenciador do universo do grau e das motos que virou meme nacional com sua saga fitness.",
+      "Ficou famoso inicialmente por vídeos de moto e humor com amigos.",
+      "Seu apelido cita uma moto Yamaha de 600 cilindradas.",
+      "Gordão da XJ."
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Toguro - Em pleno 2022, ano da Copa",
+    "aliases": [
+      "toguro",
+      "em pleno 2022",
+      "ano da copa",
+      "mansao maromba"
+    ],
+    "author": "Toguro",
+    "handle": "@toguro",
+    "avatar": "🏆",
+    "text": "Em pleno 2022, ano da Copa do Mundo, ano da tecnologia, conhece o Elon Musk? Tá fazendo foguete e você aí...",
+    "redactedWords": [
+      "2022,",
+      "Copa",
+      "tecnologia,",
+      "Elon",
+      "foguete"
+    ],
+    "clues": [
+      "Discurso motivacional que virou formato de meme para qualquer crítica cotidiana.",
+      "Sempre começa citando o ano, a Copa do Mundo, a tecnologia e o Elon Musk.",
+      "Criador da Mansão Maromba.",
+      "Toguro."
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Nego Bam - Ah, eu vou gozar",
+    "aliases": [
+      "nego bam",
+      "ah eu vou gozar",
+      "gemidao"
+    ],
+    "author": "Nego Bam",
+    "handle": "@ytpbr",
+    "avatar": "🔊",
+    "text": "Ah, eu vou gozar! Para com isso, meu irmão, eu tô no meio da sala com o volume no máximo!",
+    "redactedWords": [
+      "gozar!",
+      "irmão,",
+      "sala",
+      "volume"
+    ],
+    "clues": [
+      "O terror de quem abria vídeos no WhatsApp sem fone de ouvido nos anos 2010.",
+      "Baseado em um meme trash de funk e montagens de áudio.",
+      "Conhecido na cultura trash como Nego Bam.",
+      "Base do famoso 'gemidão do zap'."
     ]
   },
   {
     "id": 20,
-    "title": "Dança do Quadrado",
+    "title": "Kid Bengala - O maior do Brasil",
     "aliases": [
-      "danca do quadrado",
-      "cada um no seu quadrado"
+      "kid bengala",
+      "kid bengala meme"
     ],
-    "author": "Kibe Loco / Sharon",
-    "handle": "@orkut2008",
-    "avatar": "🔲",
-    "text": "Cada um no seu quadrado! Cada um no seu quadrado! Não pode sair do quadrado, cada um no seu quadrado!",
+    "author": "Kid Bengala",
+    "handle": "@kidbengala",
+    "avatar": "🍆",
+    "text": "Hoje eu acordei disposto a fazer história! Quem aí tá preparado pro tamanho do desafio?",
     "redactedWords": [
-      "quadrado!",
-      "quadrado!",
-      "sair",
-      "quadrado,",
-      "quadrado!"
+      "acordei",
+      "história!",
+      "preparado",
+      "tamanho"
     ],
     "clues": [
-      "Coreografia que virou febre em 2008 em programas de auditório e festas.",
-      "As pessoas demarcavam áreas no chão com fita adesiva para dançar.",
-      "O refrão repete uma forma geométrica de quatro lados iguais.",
-      "Música: 'Dança do Quadrado'."
+      "Figura folclórica que virou meme de duplo sentido em toda caixa de comentários brasileira.",
+      "Aparece em montagens de eleições, comerciais e piadas de quinta série.",
+      "Ex-ator de filmes adultos brasileiro.",
+      "Kid Bengala."
     ]
   },
   {
     "id": 21,
-    "title": "Sou foda",
+    "title": "Mc Gorila - Cheio de Sal",
     "aliases": [
-      "sou foda",
-      "avassaladores",
-      "na cama te esculacho"
+      "mc gorila",
+      "cheio de sal",
+      "gorila"
     ],
-    "author": "Os Avassaladores",
-    "handle": "@funk2011",
-    "avatar": "🕶️",
-    "text": "Sou foda! Na cama te esculacho, na sala ou no quarto, no beco ou no carro, eu, eu sou sinistro!",
+    "author": "MC Gorila",
+    "handle": "@mcgorila",
+    "avatar": "🦍",
+    "text": "Eu tô cheio de sal, cheio de sal! Olha o tamanho do monstro chegando no baile!",
     "redactedWords": [
-      "foda!",
-      "esculacho,",
-      "quarto,",
-      "carro,",
-      "sinistro!"
+      "cheio",
+      "sal,",
+      "tamanho",
+      "monstro"
     ],
     "clues": [
-      "Funk carioca de 2011 cujo clipe caseiro virou fenômeno absoluto no YouTube.",
-      "O vocalista usa óculos escuros e faz dancinha marcada com os amigos.",
-      "Ganhou paródias em dezenas de idiomas e jogos.",
-      "Grupo Os Avassaladores."
+      "Funkeiro carioca famoso pela voz absurdamente grave e letras trash.",
+      "Lenda dos bailes e das montagens de internet no Rio de Janeiro.",
+      "Canta o clássico 'Cheio de Sal'.",
+      "MC Gorila."
     ]
   },
   {
     "id": 22,
-    "title": "Morre Diabo",
+    "title": "Zina - Ronaldo! Brilha muito no Corinthians",
     "aliases": [
-      "morre diabo",
-      "entrevista morre diabo"
+      "zina",
+      "ronaldo",
+      "brilha muito no corinthians",
+      "panico na tv"
     ],
-    "author": "Entrevistado Policial",
-    "handle": "@plantao",
-    "avatar": "😈",
-    "text": "Eu não tenho medo de nada não! Morre, diabo! Pode vir que aqui ninguém tem medo!",
+    "author": "Zina",
+    "handle": "@paniconatv",
+    "avatar": "🦅",
+    "text": "Ronaldo! Brilha muito no Corinthians! Ronaldo! Eita porra, Ronaldo!",
     "redactedWords": [
-      "medo",
-      "Morre,",
-      "diabo!",
-      "ninguém",
-      "medo!"
+      "Ronaldo!",
+      "Brilha",
+      "Corinthians!",
+      "Ronaldo!"
     ],
     "clues": [
-      "Clássico dos programas policiais brasileiros nos anos 2000.",
-      "O detido olha fixamente para a câmera com expressão séria e grita duas palavras.",
-      "Usado até hoje em edições e vídeos de reação.",
-      "Frase: 'Morre, diabo!'."
+      "Entrevista de rua exibida no Pânico na TV em 2009 que parou o Brasil.",
+      "Um torcedor gritava repetidamente o nome do Fenômeno com o dedo apontado pro céu.",
+      "Virou quadro fixo no programa de humor.",
+      "Zina."
     ]
   },
   {
     "id": 23,
-    "title": "Modo Fábio Assunção",
+    "title": "Freddie Mercury Prateado",
     "aliases": [
-      "fabio assuncao",
-      "modo fabio assuncao",
-      "hoje eu to igual fabio assuncao"
+      "freddie mercury prateado",
+      "eduardo sterblitch",
+      "panico"
     ],
-    "author": "Internet / Carnaval",
-    "handle": "@carnavalbr",
-    "avatar": "🎉",
-    "text": "Sexta-feira chegou e hoje eu já ativei o modo Fábio Assunção: ninguém me segura até segunda!",
+    "author": "Freddie Mercury Prateado",
+    "handle": "@panico2010",
+    "avatar": "🥈",
+    "text": "Pô, meu! Assim não dá, meu! Todo mundo me zoando aqui na praia, pô, meu!",
     "redactedWords": [
-      "Sexta-feira",
-      "ativei",
-      "Fábio",
-      "Assunção:",
-      "segunda!"
+      "meu!",
+      "zoando",
+      "praia,",
+      "meu!"
     ],
     "clues": [
-      "Virou até marcha de Carnaval e máscara de festa no Brasil.",
-      "Usado como gíria para quem pretende aproveitar muito a noite ou o fim de semana.",
-      "Homenageia (de forma bem-humorada) um famoso galã de novelas da Globo.",
-      "O ator em questão é Fábio Assunção."
+      "Personagem icônico do Pânico na TV pintado inteiro de tinta prata.",
+      "Interpretado por Eduardo Sterblitch.",
+      "Famoso pelo bordão 'Pô, meu!' e pelas dancinhas bizarras.",
+      "Freddie Mercury Prateado."
     ]
   },
   {
     "id": 24,
-    "title": "Acorda, Pedrinho!",
+    "title": "Dilma - Saudando a mandioca / Estocar vento",
     "aliases": [
-      "acorda pedrinho",
-      "jovem dionisio"
+      "dilma",
+      "estocar vento",
+      "saudando a mandioca",
+      "mulher sapiens"
     ],
-    "author": "Jovem Dionísio",
-    "handle": "@jovemdionisio",
-    "avatar": "🎱",
-    "text": "Acorda, Pedrinho, que hoje tem campeonato! Vem dançar comigo, vai ver que eu te amasso!",
+    "author": "Dilma Rousseff",
+    "handle": "@dilmabr",
+    "avatar": "🌬️",
+    "text": "Nós temos que desenvolver tecnologia para estocar vento. E hoje eu estou aqui saudando a mandioca!",
     "redactedWords": [
-      "Pedrinho,",
-      "campeonato!",
-      "dançar",
-      "amasso!"
+      "tecnologia",
+      "estocar",
+      "vento.",
+      "saudando",
+      "mandioca!"
     ],
     "clues": [
-      "Hit viral de 2022 que alcançou o Top 1 do Spotify Brasil.",
-      "Inspirado em um frequentador habitual que dormia nas mesas de um bar de sinuca em Curitiba.",
-      "Banda indie curitibana Jovem Dionísio.",
-      "Começa chamando um amigo para acordar."
+      "Discursos oficiais que viraram clássicos eternos do humor e remixes na internet brasileira.",
+      "Mistura energia eólica com uma raiz típica da culinária brasileira.",
+      "Também inclui 'não acho que quem ganhar ou quem perder vai ganhar ou perder'.",
+      "Ex-presidente Dilma Rousseff."
     ]
   },
   {
     "id": 25,
-    "title": "Bambam / Hora do Show / BIRLL",
+    "title": "Cabo Daciolo - Glória a Deuxxx",
     "aliases": [
-      "bambam",
-      "hora do show",
-      "birll",
-      "ta saindo da jaula o monstro"
+      "cabo daciolo",
+      "gloria a deux",
+      "monte das oliveiras",
+      "ursal"
     ],
-    "author": "Kleber Bambam",
-    "handle": "@bambamoficial",
-    "avatar": "💪",
-    "text": "Hora do show, porra! BIRLL! Tá saindo da jaula o monstro! Aqui é bodybuilder, não é água com músculo não!",
+    "author": "Cabo Daciolo",
+    "handle": "@cabodaciolo",
+    "avatar": "⛰️",
+    "text": "Glória a Deuxxx! Você sabe o que é a URSAL? Eu vou subir no monte pra orar pela nação!",
     "redactedWords": [
-      "show,",
-      "BIRLL!",
-      "jaula",
-      "monstro!",
-      "bodybuilder,"
+      "Glória",
+      "Deuxxx!",
+      "URSAL?",
+      "monte",
+      "orar"
     ],
     "clues": [
-      "Vídeo de treino em academia que virou febre no mundo fitness brasileiro em 2016.",
-      "O protagonista é o campeão do primeiro Big Brother Brasil.",
-      "Popularizou a interjeição 'BIRLL!' nas academias do país.",
-      "Kleber Bambam gritando na musculação."
+      "Debate presidencial de 2018 na Band que gerou memes inesquecíveis.",
+      "Popularizou a teoria da URSAL e o grito arrastado 'Glória a Deuxxx'.",
+      "Passou semanas isolado no Monte das Oliveiras no Rio de Janeiro.",
+      "Cabo Daciolo."
     ]
   },
   {
     "id": 26,
-    "title": "Nazaré Confusa",
+    "title": "Luiz Pareto - O cara do ônibus / Que viagem é essa",
     "aliases": [
-      "nazare confusa",
-      "nazare matematica",
-      "calculos nazare"
+      "que viagem e essa",
+      "veio doido",
+      "onibus meme"
     ],
-    "author": "Internet Brasileira",
-    "handle": "@memesbr",
-    "avatar": "📐",
-    "text": "Eu tentando fazer a conta de dividir o churrasco no domingo sendo que eu só bebi refrigerante e comi pão de alho.",
+    "author": "Passageiro do Ônibus",
+    "handle": "@busaobr",
+    "avatar": "🚌",
+    "text": "Que viagem é essa, véi? Tá doido, irmão? Olha as ideias desse cara dentro do ônibus!",
     "redactedWords": [
-      "conta",
-      "churrasco",
-      "domingo",
-      "refrigerante",
-      "alho."
+      "viagem",
+      "véi?",
+      "doido,",
+      "ônibus!"
     ],
     "clues": [
-      "Formato de meme exportado do Brasil para o mundo inteiro ('Math Lady').",
-      "Mostra uma personagem loira olhando para os lados com cara de dúvida.",
-      "Acompanhado de fórmulas de álgebra e geometria passando na tela.",
-      "Baseado na cena de Nazaré Tedesco na prisão em Senhora do Destino."
+      "Reação clássica de um passageiro incrédulo com o papo de alguém no transporte público.",
+      "Virou figurinha obrigatória para qualquer post sem sentido na internet.",
+      "Frase: 'Que viagem é essa, véi?'",
+      "Meme clássico do ônibus."
     ]
   },
   {
     "id": 27,
-    "title": "Xurrasco / Lovezinho",
+    "title": "Nego Ney - O mal encarnado",
     "aliases": [
-      "xurrasco",
-      "lovezinho",
-      "dancinha xurrasco"
+      "nego ney",
+      "meme nego ney"
     ],
-    "author": "Xurrasco 021",
-    "handle": "@xurrasco_021",
-    "avatar": "🕺",
-    "text": "Eu não quero mais saber de nada, só quero dançar Lovezinho no quarto com a luz apagada e o ventilador ligado.",
+    "author": "Internet Shitpost BR",
+    "handle": "@shitpostbr",
+    "avatar": "👦🏾",
+    "text": "Atenção autoridades: Nego Ney acaba de escapar da contenção e está planejando dominar o planeta Terra.",
     "redactedWords": [
-      "dançar",
-      "Lovezinho",
-      "quarto",
-      "apagada",
-      "ventilador"
+      "Nego",
+      "Ney",
+      "escapar",
+      "dominar",
+      "Terra."
     ],
     "clues": [
-      "Fenômeno do TikTok brasileiro no início de 2023.",
-      "Um jovem do Rio de Janeiro dançando no quarto conquistou milhões de seguidores.",
-      "A música era uma versão acelerada de 'Say It Right' de Nelly Furtado.",
-      "O influenciador ficou conhecido como Xurrasco."
+      "Menino carioca que virou o maior vilão fictício da história do shitpost brasileiro em 2019.",
+      "Era culpado ironicamente por todas as catástrofes mundiais nos memes.",
+      "Ficou famoso originalmente por uma dancinha de funk.",
+      "Nego Ney."
     ]
   },
   {
     "id": 28,
-    "title": "Meu Pintinho Amarelinho / Galinha Pintadinha",
+    "title": "Gato Mia / Eu sou rico!",
     "aliases": [
-      "galinha pintadinha",
-      "meu pintinho amarelinho"
+      "eu sou rico",
+      "carolina ferraz",
+      "beleza pura"
     ],
-    "author": "Galinha Pintadinha",
-    "handle": "@galinhapintadinha",
-    "avatar": "🐔",
-    "text": "Meu pintinho amarelinho cabe aqui na minha mão, na minha mão! Quando quer comer bichinhos, com seus pezinhos ele cisca o chão.",
+    "author": "Norma (Carolina Ferraz)",
+    "handle": "@belezapura",
+    "avatar": "💎",
+    "text": "Eu sou rica! Eu sou ricaaa! Não preciso mais trabalhar, eu sou rica!",
     "redactedWords": [
-      "amarelinho",
-      "mão,",
-      "comer",
-      "bichinhos,",
-      "chão."
+      "rica!",
+      "ricaaa!",
+      "trabalhar,",
+      "rica!"
     ],
     "clues": [
-      "Maior fenômeno infantil do YouTube brasileiro, com bilhões de visualizações.",
-      "Criado por produtores de Campinas (SP) em 2006.",
-      "Protagonizado por uma galinha azul de bolinhas brancas.",
-      "Clássico 'Meu Pintinho Amarelinho'."
+      "Cena da novela Beleza Pura (2008) que virou grito oficial de dia de pagamento no Brasil.",
+      "A personagem grita histérica na frente de uma loja após descobrir uma fortuna.",
+      "Interpretada por Carolina Ferraz.",
+      "Frase: 'Eu sou rica!'"
     ]
   },
   {
     "id": 29,
-    "title": "Cachorro Caramelo na nota de 200",
+    "title": "Bambam - Eu quero é que se foda",
     "aliases": [
-      "cachorro caramelo",
-      "vira lata caramelo",
-      "nota de 200"
+      "tiozao do churrasco",
+      "pave ou pacume",
+      "e pave ou pacume"
     ],
-    "author": "Patrimônio Nacional",
-    "handle": "@caramelobr",
-    "avatar": "🐕",
-    "text": "Petição oficial para colocar o vira-lata caramelo na nota de 200 reais, porque ele representa o Brasil muito melhor.",
+    "author": "Tio do Pavê",
+    "handle": "@natalbr",
+    "avatar": "🍮",
+    "text": "E aí sobrinho, esse doce aí é pavê ou pacumê? Hahahaha, tô só esperando o peru ficar pronto!",
     "redactedWords": [
-      "vira-lata",
-      "caramelo",
-      "200",
-      "reais,",
-      "Brasil"
+      "sobrinho,",
+      "pavê",
+      "pacumê?",
+      "peru"
     ],
     "clues": [
-      "Quando o Banco Central anunciou a cédula de R$ 200 em 2020, a internet pediu esse mascote no lugar do lobo-guará.",
-      "É considerado o animal símbolo não oficial de todas as ruas do Brasil.",
-      "Aparece em invasões de campo, casamentos e perseguições a motoqueiros.",
-      "O famoso cachorro vira-lata caramelo."
+      "A piada mais temida de todas as ceias de Natal e almoços de domingo no Brasil.",
+      "Envolve uma sobremesa clássica de biscoito champanhe com creme.",
+      "Marca registrada do tiozão brasileiro.",
+      "É pavê ou pacumê?"
     ]
   },
   {
     "id": 30,
-    "title": "Canarinho Pistola",
+    "title": "Dona Irene - Cadê o chinelo?",
     "aliases": [
-      "canarinho pistola",
-      "canarinho",
-      "selecao brasileira"
+      "mae brasileira chinelo",
+      "na volta a gente compra"
     ],
-    "author": "Torcida Brasileira",
-    "handle": "@cbf_futebol",
-    "avatar": "🐤",
-    "text": "Não importa a crise, quando toca o hino na Copa do Mundo e aparece o Canarinho Pistola, eu já acredito no Hexa!",
+    "author": "Mãe Brasileira",
+    "handle": "@maebr",
+    "avatar": "🩴",
+    "text": "Na volta a gente compra! E se continuar chorando na rua, quando chegar em casa a conversa vai ser com a chinela!",
     "redactedWords": [
-      "Copa",
-      "Mundo",
-      "Canarinho",
-      "Pistola,",
-      "Hexa!"
+      "volta",
+      "compra!",
+      "chorando",
+      "chinela!"
     ],
     "clues": [
-      "Mascote oficial da Seleção Brasileira que ganhou expressão brava em 2016.",
-      "Virou o símbolo máximo da torcida brasileira nas Copas de 2018 e 2022.",
-      "Conhecido por ter a sobrancelha franzida e cara de poucos amigos.",
-      "O mascote Canarinho Pistola."
+      "A maior mentira contada na infância de todo brasileiro no shopping ou supermercado.",
+      "Garante que o brinquedo será comprado mais tarde (o que nunca acontece).",
+      "Acompanhada da ameaça do calçado de borracha.",
+      "Frase: 'Na volta a gente compra!'"
     ]
   },
   {
     "id": 31,
-    "title": "Irineu, você não sabe nem eu",
+    "title": "Gretchen - Conga La Conga / A Fazenda",
     "aliases": [
-      "irineu",
-      "voce nao sabe nem eu",
-      "irineu voce nao sabe nem eu"
+      "gretchen a fazenda",
+      "gretchen meme",
+      "rainha dos gifs"
     ],
-    "author": "Jovem na Rua",
-    "handle": "@vinesbr",
-    "avatar": "🧢",
-    "text": "Qual é o seu nome? Irineu! Você não sabe, nem eu!",
+    "author": "Gretchen",
+    "handle": "@gretchen",
+    "avatar": "💃",
+    "text": "Eu não sou obrigada a nada! Vou arrumar minhas malas, tocar o sino e sair dessa fazenda agora mesmo!",
     "redactedWords": [
-      "nome?",
-      "Irineu!",
-      "sabe,",
-      "eu!"
+      "obrigada",
+      "malas,",
+      "sino",
+      "fazenda"
     ],
     "clues": [
-      "Vídeo curtíssimo estilo Vine que virou resposta padrão para qualquer pergunta difícil no Brasil.",
-      "Gravado na rua quando um repórter pergunta o nome de um rapaz de boné.",
-      "A rima rápida com o nome próprio tornou a frase inesquecível.",
-      "Resposta: 'Irineu! Você não sabe, nem eu!'"
+      "Participação histórica no reality A Fazenda 5 que gerou milhares de GIFs usados no mundo inteiro.",
+      "Inclui cenas lavando louça com cara de tédio, batendo cabelo e discutindo na cozinha.",
+      "Cantora de 'Conga, Conga, Conga'.",
+      "Gretchen."
     ]
   },
   {
     "id": 32,
-    "title": "Já acabou, Jéssica?",
+    "title": "Nicole Bahls - Eu não tenho paciência",
     "aliases": [
-      "ja acabou jessica",
-      "acabou jessica",
-      "jessica briga"
+      "nicole bahls",
+      "nao tenho paciencia",
+      "nicole bahls meme"
     ],
-    "author": "Lara",
-    "handle": "@minasgerais",
-    "avatar": "💇‍♀️",
-    "text": "Já acabou, Jéssica? Porque se já acabou eu vou levantar e ir embora agora mesmo.",
+    "author": "Nicole Bahls",
+    "handle": "@nicolebahls",
+    "avatar": "👠",
+    "text": "Eu não tenho paciência com quem tá começando agora! Sério mesmo, não dá pra conversar!",
     "redactedWords": [
-      "acabou,",
-      "Jéssica?",
-      "levantar",
-      "embora"
+      "paciência",
+      "começando",
+      "agora!",
+      "conversar!"
     ],
     "clues": [
-      "Viral de 2015 gravado na saída de uma escola em Alto Jequitibá (MG).",
-      "Após uma briga entre duas adolescentes, a que estava no chão se levanta plena e faz a pergunta.",
-      "Virou sinônimo de manter a classe e a calma depois de um barraco.",
-      "Frase: 'Já acabou, Jéssica?'"
+      "Ex-panicat e ícone de realities brasileiros famosa pelas frases espontâneas e sinceras.",
+      "Virou figurinha clássica para responder iniciantes ou pessoas sem noção.",
+      "Também protagonizou memes com 'Urach' e 'Viviane Araújo'.",
+      "Nicole Bahls."
     ]
   },
   {
     "id": 33,
-    "title": "Sabe de nada, inocente!",
+    "title": "Andressa Urach - Fase Miss Bumbum / A Fazenda",
     "aliases": [
-      "sabe de nada inocente",
-      "compadre washington"
+      "andressa urach",
+      "urach a fazenda",
+      "cuspe a fazenda"
     ],
-    "author": "Compadre Washington",
-    "handle": "@eotchan",
-    "avatar": "🎶",
-    "text": "Sabe de nada, inocente! Ordinária! Olha o que ela tá fazendo ali, sabe de nada!",
+    "author": "Andressa Urach",
+    "handle": "@andressaurach",
+    "avatar": "💋",
+    "text": "Pode cuspir na minha cara! Eu sou falsa mesmo, sou mentirosa, mas não baixo a cabeça pra ninguém aqui!",
     "redactedWords": [
-      "nada,",
-      "inocente!",
-      "Ordinária!",
-      "fazendo"
+      "cuspir",
+      "cara!",
+      "falsa",
+      "mentirosa,",
+      "cabeça"
     ],
     "clues": [
-      "Comercial de site de classificados que bombou em 2014.",
-      "Protagonizado pelo vocalista do grupo É o Tchan!",
-      "Bordão usado sempre que alguém parece ingênuo diante de uma situação óbvia.",
-      "Compadre Washington dizendo 'Sabe de nada, inocente!'."
+      "Protagonista das maiores brigas televisivas da história dos realities brasileiros (A Fazenda 6).",
+      "Sua rivalidade com Denise Rocha e Bárbara Evans virou patrimônio da TV trash.",
+      "Ex-vice Miss Bumbum.",
+      "Andressa Urach."
     ]
   },
   {
     "id": 34,
-    "title": "Senhora! Volta aqui, senhora!",
+    "title": "Jojo Todynho - Que tiro foi esse",
     "aliases": [
-      "senhora volta aqui",
-      "senhora",
-      "correndo da reporter"
+      "jojo todynho",
+      "que tiro foi esse",
+      "que tiro foi esse viado"
     ],
-    "author": "Repórter / Funcionária Fantasma",
-    "handle": "@goias",
-    "avatar": "🏃‍♀️",
-    "text": "Senhora! Senhora! Por que a senhora está correndo? Volta aqui, senhora! Só uma pergunta!",
+    "author": "Jojo Todynho",
+    "handle": "@jojotodynho",
+    "avatar": "💥",
+    "text": "Que tiro foi esse? Que tiro foi esse que tá um arraso! Nois chega no baile e para tudo!",
     "redactedWords": [
-      "Senhora!",
-      "correndo?",
-      "Volta",
-      "pergunta!"
+      "tiro",
+      "esse?",
+      "arraso!",
+      "baile"
     ],
     "clues": [
-      "Reportagem investigativa de 2015 em Goiás sobre servidores que batiam ponto e iam embora.",
-      "Ao ser abordada na rua, a entrevistada saiu correndo em disparada enquanto a repórter corria atrás.",
-      "Virou meme universal para fugir de boletos, trabalho e responsabilidades.",
-      "Grito desesperado: 'Senhora! Senhora!'"
+      "Hit viral do verão de 2018 que gerou desafio de cair no chão ao ouvir o som de disparo.",
+      "Cantora carioca campeã de A Fazenda 12.",
+      "Famosa também pelos áudios de bronca no Instagram.",
+      "Jojo Todynho."
     ]
   },
   {
     "id": 35,
-    "title": "Bambam / É 37 anos, caralho!",
+    "title": "Karol Conká - Qualquer coisa me bota no paredão",
     "aliases": [
-      "37 anos",
-      "edenilson 41 anos",
-      "edenilson"
+      "karol conka",
+      "me bota no paredao",
+      "mamacita bbb"
     ],
-    "author": "Renata Silveira / Villani",
-    "handle": "@brasileirao",
-    "avatar": "🚩",
-    "text": "Cuesta na meia esquerda, ameaçou, não bateu, vem pra tabela, Peglow pro Edenilson... 41 ANOS! Subiu a bandeira!",
+    "author": "Karol Conká",
+    "handle": "@karolconka",
+    "avatar": "🐍",
+    "text": "Qualquer coisa me bota no paredão! Eu tenho minha carreira lá fora bem bonita, não preciso disso aqui não!",
     "redactedWords": [
-      "Cuesta",
-      "tabela,",
-      "Edenilson...",
-      "ANOS!",
-      "bandeira!"
+      "paredão!",
+      "carreira",
+      "bonita,",
+      "preciso"
     ],
     "clues": [
-      "Narração dramática da rodada final do Campeonato Brasileiro de 2020 (em fevereiro de 2021).",
-      "Um gol nos acréscimos daria o título ao Internacional após décadas de jejum, mas foi anulado por impedimento.",
-      "A narração de Gustavo Villani virou copypasta e áudio icônico do futebol brasileiro.",
-      "Envolve Cuesta, Edenilson e o grito de '41 anos!'."
+      "Frase icônica do BBB21 que precedeu a maior rejeição da história do programa (99,17%).",
+      "Autointitulada 'Mamacita' dentro da casa.",
+      "Virou áudio padrão no TikTok para quando alguém quer desistir de tudo.",
+      "Karol Conká."
     ]
   },
   {
     "id": 36,
-    "title": "Fica, vai ter bolo!",
+    "title": "Gil do Vigor - O Brasil tá lascado!",
     "aliases": [
-      "fica vai ter bolo",
-      "vai ter bolo"
+      "gil do vigor",
+      "o brasil ta lascado",
+      "tchaki tchaki",
+      "basculho"
     ],
-    "author": "Internet Brasileira",
-    "handle": "@orkut_classicos",
-    "avatar": "🎂",
-    "text": "Não vai embora agora não! Fica, vai ter bolo de chocolate com brigadeiro daqui a pouquinho!",
+    "author": "Gil do Vigor",
+    "handle": "@gildovigor",
+    "avatar": "🎓",
+    "text": "O Brasil tá lascado! Eu não vim do lixo pra perder pra basculho não, meu amor! Tchaki tchaki!",
     "redactedWords": [
-      "embora",
-      "Fica,",
-      "bolo",
-      "chocolate",
-      "brigadeiro"
+      "Brasil",
+      "lascado!",
+      "lixo",
+      "basculho",
+      "Tchaki"
     ],
     "clues": [
-      "Uma das frases mais clássicas da era Orkut e Facebook no Brasil.",
-      "Usada para convencer amigos a não saírem de uma conversa, festa ou grupo.",
-      "Promete uma sobremesa típica de aniversário como incentivo.",
-      "Frase: 'Fica, vai ter bolo!'"
+      "Economista pernambucano que marcou o BBB21 com seus surtos e dancinhas.",
+      "Popularizou a palavra 'basculho' e o grito 'O Brasil tá lascado!'.",
+      "Fez PhD nos Estados Unidos logo após o reality.",
+      "Gil do Vigor."
     ]
   },
   {
     "id": 37,
-    "title": "Gente, como faz pra desver?",
+    "title": "Bambam / Kleber Bambam - É 13, porra!",
     "aliases": [
-      "como faz pra desver",
-      "desver",
-      "quero desver"
+      "felipe neto nao faz sentido",
+      "nao faz sentido",
+      "crepusculo felipe neto"
     ],
-    "author": "Tuiteiro Brasileiro",
-    "handle": "@twitterbr",
-    "avatar": "🙈",
-    "text": "Alguém sabe onde aperta no cérebro pra desver o que eu acabei de ler nessa timeline hoje?",
+    "author": "Felipe Neto (2010)",
+    "handle": "@felipeneto2010",
+    "avatar": "🕶️",
+    "text": "Isso simplesmente não faz sentido! Como é que um vampiro brilha no sol igual purpurina? Pelo amor de Deus!",
     "redactedWords": [
-      "aperta",
-      "cérebro",
-      "desver",
-      "timeline"
+      "sentido!",
+      "vampiro",
+      "brilha",
+      "purpurina?",
+      "Deus!"
     ],
     "clues": [
-      "Reação clássica das redes sociais brasileiras diante de algo bizarro ou constrangedor.",
-      "Popularizou o verbo inventado que significa 'apagar uma imagem da memória'.",
-      "Muito acompanhado de imagens lavando os olhos com água sanitária.",
-      "Pergunta: 'Como faz pra desver?'"
+      "Vídeo de 2010 que inaugurou a era dos vlogs de opinião e xingamentos no YouTube Brasil.",
+      "Gravado com óculos escuros e fundo preto criticando a saga Crepúsculo.",
+      "Nome do quadro: 'Não Faz Sentido!'.",
+      "Felipe Neto no início da carreira."
     ]
   },
   {
     "id": 38,
-    "title": "O miserável é um gênio",
+    "title": "Cauê Moura - Desce a Letra / Rap do Minecraft",
     "aliases": [
-      "o miseravel e um genio",
-      "vegeta meme"
+      "caue moura",
+      "desce a letra"
     ],
-    "author": "Vegeta (Dublagem BR)",
-    "handle": "@dragonballbr",
-    "avatar": "🔥",
-    "text": "O miserável é um gênio! Como ele conseguiu pensar numa estratégia dessas em tão pouco tempo?",
+    "author": "Cauê Moura",
+    "handle": "@cauemoura",
+    "avatar": "🧔",
+    "text": "Salve galera do Desce a Letra! Hoje eu tô aqui pra falar de mais uma treta absurda dessa internet brasileira!",
     "redactedWords": [
-      "miserável",
-      "gênio!",
-      "estratégia",
-      "tempo?"
+      "Desce",
+      "Letra!",
+      "treta",
+      "absurda"
     ],
     "clues": [
-      "Frame de anime dublado em português que virou template obrigatório de memes no Brasil.",
-      "Usado sempre que alguém cria uma gambiarra brilhante ou solução inesperada.",
-      "Protagonizado pelo príncipe dos Saiyajins.",
-      "Vegeta dizendo: 'O miserável é um gênio!'."
+      "Um dos vlogueiros mais barulhentos e icônicos da geração 2010 do YouTube BR.",
+      "Famoso pela barba longa, voz gritada e músicas paródia.",
+      "Criador do canal 'Desce a Letra'.",
+      "Cauê Moura."
     ]
   },
   {
     "id": 39,
-    "title": "Hoje não, Faro!",
+    "title": "Luba - Turma / Desnecessauro",
     "aliases": [
-      "hoje nao faro",
-      "rodrigo faro"
+      "luba",
+      "lubatv",
+      "desnecessauro"
     ],
-    "author": "Participante do Hora do Faro",
-    "handle": "@horadofaro",
-    "avatar": "🙅",
-    "text": "Hoje não, Faro! Hoje não! Pode guardar essa história triste porque hoje eu não vou chorar!",
+    "author": "LubaTV",
+    "handle": "@lubatv",
+    "avatar": "🦖",
+    "text": "Olá turma! Hoje vamos reagir aos piores posts do Reddit e invocar o Desnecessauro pra essa situação!",
     "redactedWords": [
-      "Hoje",
-      "Faro!",
-      "história",
-      "chorar!"
+      "turma!",
+      "reagir",
+      "Reddit",
+      "Desnecessauro"
     ],
     "clues": [
-      "Meme inspirado nos quadros emocionantes dos programas dominicais de Rodrigo Faro.",
-      "Usado quando alguém tenta fazer drama ou manipular emocionalmente outra pessoa.",
-      "Variação brasileira do meme 'Today, no'.",
-      "Frase: 'Hoje não, Faro!'"
+      "Youtuber catarinense famoso pelos vídeos de react de Reddit ('Nice Guys', 'Entitled Parents').",
+      "Popularizou o meme do dinossauro para situações sem necessidade.",
+      "Cumprimenta os inscritos com 'Olá turma!'.",
+      "Luba (LubaTV)."
     ]
   },
   {
     "id": 40,
-    "title": "Eu tô passado, chocada!",
+    "title": "Maicon Küster - Kotaka / Trollagem",
     "aliases": [
-      "eu to passado chocada",
-      "passada chocada",
-      "meu deus"
+      "maicon kuster",
+      "kotaka"
     ],
-    "author": "Internet Brasileira",
-    "handle": "@fofocabr",
-    "avatar": "😱",
-    "text": "Eu tô passada, chocada! Meu Deus, Jesus, Maria, José! Nunca imaginei uma reviravolta dessas!",
+    "author": "Maicon Küster",
+    "handle": "@maiconkuster",
+    "avatar": "🎭",
+    "text": "Salve seus bando de arrombado! Hoje eu e o Kotaka vamos analisar os piores perfis dessa internet!",
     "redactedWords": [
-      "passada,",
-      "chocada!",
-      "Jesus,",
-      "reviravolta"
+      "arrombado!",
+      "Kotaka",
+      "analisar",
+      "perfis"
     ],
     "clues": [
-      "Áudio viral muito usado no TikTok e Reels para reagir a fofocas surpreendentes.",
-      "Combina duas palavras de espanto seguidas de exclamações religiosas.",
-      "Virou figurinha indispensável em grupos de amigos.",
-      "Começa com 'Eu tô passada, chocada!'."
+      "Youtuber paranaense famoso pelo humor ácido, personagens bizarros e vídeos de crítica.",
+      "Sempre grava acompanhado do editor e amigo Kotaka.",
+      "Conhecido por suas imitações e paródias de influencers.",
+      "Maicon Küster."
     ]
   },
   {
     "id": 41,
-    "title": "Diferentona / Não sou como as outras garotas",
+    "title": "Orochinho - Mitadas / Tio Orochi",
     "aliases": [
-      "diferentona",
-      "eu sou diferentona"
+      "orochinho",
+      "tio orochi",
+      "pedro orochi"
     ],
-    "author": "Tumblr / Twitter BR",
-    "handle": "@diferentona",
-    "avatar": "🦄",
-    "text": "Enquanto as outras garotas vão pra balada, eu fico em casa comendo brigadeiro de panela e vendo série. Muito diferentona.",
+    "author": "Orochinho",
+    "handle": "@tioorochi",
+    "avatar": "🚬",
+    "text": "Mais uma mitada violenta acontecendo na timeline, pode fechar o aplicativo por hoje que já deu!",
     "redactedWords": [
-      "balada,",
-      "brigadeiro",
-      "panela",
-      "série.",
-      "diferentona."
+      "mitada",
+      "violenta",
+      "timeline,",
+      "aplicativo"
     ],
     "clues": [
-      "Meme irônico que satirizava posts adolescentes no Facebook e Tumblr nos anos 2010.",
-      "Zombava de quem achava que gostar de comida, dormir ou ver filmes era algo super exclusivo.",
-      "Popularizou o adjetivo irônico no aumentativo.",
-      "Termo: 'Diferentona'."
+      "Youtuber e streamer famoso pela ironia pesada e por zoar 'mitadas' de internet.",
+      "Começou fazendo vídeos sobre Naruto e migrou para reacts ácidos.",
+      "Conhecido como Tio Orochi.",
+      "Pedro Orochi (Orochinho)."
     ]
   },
   {
     "id": 42,
-    "title": "Rihanna, me dá um real?",
+    "title": "Defante - Repórter Doidão",
     "aliases": [
-      "rihanna me da um real",
-      "menino rihanna"
+      "diogo defante",
+      "defante",
+      "reporter doidao"
     ],
-    "author": "Garoto na Praia (RJ)",
-    "handle": "@riodejaneiro",
-    "avatar": "💵",
-    "text": "Ei, Rihanna! Rihanna, me dá um real? Só um realzinho pra comprar um picolé aqui na praia!",
+    "author": "Diogo Defante",
+    "handle": "@diogodefante",
+    "avatar": "🎤",
+    "text": "Valeu, natalina! Tô aqui ao vivo no meio da multidão entrevistando os malucos da Copa do Mundo!",
     "redactedWords": [
-      "Rihanna!",
-      "real?",
-      "realzinho",
-      "picolé",
-      "praia!"
+      "natalina!",
+      "multidão",
+      "malucos",
+      "Copa"
     ],
     "clues": [
-      "Aconteceu durante uma passagem da cantora pop internacional pelo Rio de Janeiro.",
-      "Um menino abordou a estrela mundial pedindo uma moeda de valor mínimo.",
-      "Mostra a espontaneidade inconfundível do carioca diante de celebridades globais.",
-      "Pedido feito à cantora Rihanna."
+      "Humorista carioca famoso pelas entrevistas caóticas na rua e na Copa do Catar.",
+      "Criador do personagem 'Repórter Doidão' e do meme 'Valeu, natalina!'.",
+      "Também vocalista da banda Raimundos (brincadeira interna) / Rango Brabo.",
+      "Diogo Defante."
     ]
   },
   {
     "id": 43,
-    "title": "Isso a Globo não mostra",
+    "title": "Luisa Marilac - Bons drinks",
     "aliases": [
-      "isso a globo nao mostra",
-      "quadro fantastico"
+      "luisa marilac",
+      "bons drinks",
+      "e teve boatos"
     ],
-    "author": "Fantástico / Memes",
-    "handle": "@showdavida",
-    "avatar": "🌐",
-    "text": "Olha esse flagrante absurdo que aconteceu nos bastidores da televisão! Isso a Globo não mostra!",
+    "author": "Luisa Marilac",
+    "handle": "@luisamarilac",
+    "avatar": "🍹",
+    "text": "E teve boatos que eu ainda estava na pior. Se isso é estar na pior, porra, o que quer dizer estar bem, né? Bons drinks!",
     "redactedWords": [
-      "flagrante",
-      "bastidores",
-      "televisão!",
-      "Globo",
-      "mostra!"
+      "boatos",
+      "pior.",
+      "porra,",
+      "drinks!"
     ],
     "clues": [
-      "Começou como frase irônica de internautas apontando teorias ou erros na emissora.",
-      "Fez tanto sucesso que a própria TV Globo adotou o nome como quadro oficial de humor no Fantástico em 2019.",
-      "Misturava cenas de novelas, telejornais e memes da internet.",
-      "Frase: 'Isso a Globo não mostra'."
+      "Vídeo gravado numa piscina na Espanha em 2011 que se tornou um dos maiores clássicos LGBTQIA+ e trash do Brasil.",
+      "Segura uma taça na piscina rebatendo fofocas sobre sua vida.",
+      "Termina brindando com a frase 'Bons drinks!'.",
+      "Luisa Marilac."
     ]
   },
   {
     "id": 44,
-    "title": "Laranjo / Putz",
+    "title": "Stefhany Absoluta - Crossfox",
     "aliases": [
-      "laranjo",
-      "meme laranjo",
-      "laranja meme"
+      "stefhany absoluta",
+      "crossfox",
+      "no meu crossfox"
     ],
-    "author": "Páginas de Memes BR",
-    "handle": "@laranjo",
-    "avatar": "🍊",
-    "text": "Putz, esqueci de descongelar o frango e minha mãe já tá chegando na esquina. Fui de base.",
+    "author": "Stefhany Absoluta",
+    "handle": "@stefhanyabsoluta",
+    "avatar": "🚙",
+    "text": "Eu sou Stefhany, no meu Crossfox eu vou sair, vou dançar, eu sou absoluta!",
     "redactedWords": [
-      "Putz,",
-      "descongelar",
-      "frango",
-      "esquina.",
-      "base."
+      "Stefhany,",
+      "Crossfox",
+      "dançar,",
+      "absoluta!"
     ],
     "clues": [
-      "Personagem careca e alaranjado desenhado de forma tosca que dominou o Facebook brasileiro em 2018.",
-      "Costumava falar com erros propositais de português e cara de desespero.",
-      "Inspirou uma família inteira de frutas com rostos humanos (Limoncio, Bergamoto).",
-      "O personagem Laranjo."
+      "Clipe caseiro do Piauí que viralizou em 2009 e levou a cantora para todos os programas de TV.",
+      "Uma versão em português de 'A Thousand Miles' exaltando um carro da Volkswagen.",
+      "Bordão: 'Eu sou absoluta!'.",
+      "Stefhany do Crossfox."
     ]
   },
   {
     "id": 45,
-    "title": "Xuxa / Senta lá, Cláudia!",
+    "title": "MC Mayara - Minha primeira vez / Ai como eu tô bandida",
     "aliases": [
-      "senta la claudia",
-      "senta la claudia xuxa"
+      "mc mayara",
+      "ai como eu to bandida",
+      "teoria da branca de neve"
     ],
-    "author": "Xuxa Meneghel",
-    "handle": "@xoudaxuxa",
-    "avatar": "👑",
-    "text": "Aham, Cláudia, senta lá! Depois a gente conversa, agora senta lá no seu lugar!",
+    "author": "MC Mayara",
+    "handle": "@mcmayara",
+    "avatar": "🍎",
+    "text": "Ai como eu tô bandida! Porque um só é pouco, dois é bom e três é demais!",
     "redactedWords": [
-      "Cláudia,",
-      "senta",
-      "conversa,",
-      "lugar!"
+      "bandida!",
+      "pouco,",
+      "bom",
+      "demais!"
     ],
     "clues": [
-      "Clássico absoluto do programa infantil Xou da Xuxa resgatado na era do YouTube.",
-      "A apresentadora tenta manter a ordem entre as crianças agitadas no estúdio.",
-      "Virou resposta padrão para cortar alguém que está falando besteira ou interrompendo.",
-      "Frase: 'Aham, Cláudia, senta lá!'."
+      "Funkeira curitibana que bombou no início dos anos 2010 com clipes trash e coreografias marcantes.",
+      "Famosa por 'Ai Como Eu Tô Bandida' e 'Teoria da Branca de Neve'.",
+      "Ícone nostálgico do YouTube Brasil 2012.",
+      "MC Mayara."
     ]
   },
   {
     "id": 46,
-    "title": "Aí dentro! / Vai dar namoro",
+    "title": "Wanessa Wolf - Gamer / Diva",
     "aliases": [
-      "ai dentro",
-      "ai dentro meme"
+      "wanessa wolf",
+      "wanessa"
     ],
-    "author": "Humor Nordestino",
-    "handle": "@nordeste",
-    "avatar": "🌵",
-    "text": "Rapaz, deixe de conversa fiada e vá procurar o que fazer! Aí dentro!",
+    "author": "Wanessa Wolf",
+    "handle": "@wanessawolf",
+    "avatar": "🐺",
+    "text": "Gente, para de me focar no jogo! Eu só queria fazer minha gameplay em paz sem ninguém me stream snipando!",
     "redactedWords": [
-      "conversa",
-      "fiada",
-      "procurar",
-      "dentro!"
+      "focar",
+      "jogo!",
+      "gameplay",
+      "snipando!"
     ],
     "clues": [
-      "Expressão clássica do Ceará e do Nordeste que ganhou o Brasil inteiro nas redes sociais.",
-      "Usada para rebater provocações, elogios suspeitos ou piadas de duplo sentido.",
-      "Popularizada por humoristas cearenses e vídeos de reação.",
-      "Expressão: 'Aí dentro!'."
+      "Streamer brasileira famosa pelos clips caóticos jogando Dead by Daylight e Roblox.",
+      "Seus gritos e reações viraram áudios virais no TikTok e Twitter.",
+      "Conhecida como Wanessa Wolf.",
+      "Wanessa Wolf."
     ]
   },
   {
     "id": 47,
-    "title": "Boleto pago / Adulto sofre",
+    "title": "Rato Borrachudo - Aí sim, fomos surpreendidos",
     "aliases": [
-      "boleto",
-      "pagar boleto",
-      "vida adulta boleto"
+      "rato borrachudo",
+      "mascara de rato"
     ],
-    "author": "Trabalhador Brasileiro",
-    "handle": "@contasapagar",
-    "avatar": "🧾",
-    "text": "O salário caiu na conta às 8h da manhã e às 8h05 já foi embora pagando boleto. Vida adulta é uma cilada!",
+    "author": "Rato Borrachudo",
+    "handle": "@ratoborrachudo",
+    "avatar": "🐭",
+    "text": "Fala galera, aqui é o Rato Borrachudo! Hoje vamos testar essa gambiarra absurda que eu comprei na internet!",
     "redactedWords": [
-      "salário",
-      "manhã",
-      "pagando",
-      "boleto.",
-      "cilada!"
+      "Rato",
+      "Borrachudo!",
+      "gambiarra",
+      "comprei"
     ],
     "clues": [
-      "Tema número 1 de desabafos humorísticos no Twitter e Instagram no início de todo mês.",
-      "Envolve um documento bancário com código de barras temido por todos.",
-      "Mistura humor com a realidade financeira do trabalhador.",
-      "O famoso 'boleto'."
+      "Youtuber gamer pioneiro que ficou anos sem mostrar o rosto usando uma máscara de rato.",
+      "Famoso pelos rages, edições aceleradas e vídeos de unboxings duvidosos.",
+      "Rato Borrachudo.",
+      "Rato Borrachudo."
     ]
   },
   {
     "id": 48,
-    "title": "Gretchen / Rainha dos Memes",
+    "title": "Caze / Chico Moedas - Aquariano Nato",
     "aliases": [
-      "gretchen",
-      "rainha dos memes",
-      "gifs da gretchen"
+      "aquariano nato",
+      "chico moedas",
+      "eu tentei"
     ],
-    "author": "Gretchen",
-    "handle": "@gretchenoficial",
-    "avatar": "💃",
-    "text": "Não gostou? Paciência, querida! Eu tô bem, tô plena, tô maravilhosa e não devo nada pra ninguém!",
+    "author": "Chico Moedas",
+    "handle": "@chicomoedas",
+    "avatar": "♒",
+    "text": "Eu tentei! Não fui moleque com você, mas sou aquariano nato e não nasci pra ficar preso!",
     "redactedWords": [
-      "Paciência,",
-      "querida!",
-      "plena,",
-      "maravilhosa",
-      "ninguém!"
+      "tentei!",
+      "moleque",
+      "aquariano",
+      "nato",
+      "preso!"
     ],
     "clues": [
-      "Cantora brasileira que se tornou a maior estrela de GIFs e figurinhas do mundo.",
-      "Suas expressões faciais em realities e entrevistas servem para qualquer situação.",
-      "Até a cantora Katy Perry a convidou para um lyric video por causa dos memes.",
-      "Maria Odete Brito de Miranda, a Gretchen."
+      "Frase de pedido de desculpas que virou meme nacional sobre signos e relacionamentos.",
+      "Mistura 'Eu tentei, não fui moleque' com justificativa astrológica.",
+      "Envolve o ex-namorado de Luísa Sonza.",
+      "Chico Moedas / Aquariano Nato."
     ]
   },
   {
     "id": 49,
-    "title": "Chico Moedas / Aquariano Nato",
+    "title": "Mc Melody - Falsete",
     "aliases": [
-      "chico moedas",
-      "chico se tu me quiseres",
-      "luisa sonza chico"
+      "mc melody",
+      "melody falsete",
+      "fale bem ou fale mal"
     ],
-    "author": "Internet Brasileira",
-    "handle": "@mpb2023",
-    "avatar": "🪙",
-    "text": "Chico, se tu me quiseres, sou dessas mulheres de se apaixonar... Mas não vai fumar no bar da esquina!",
+    "author": "MC Melody",
+    "handle": "@melodyoficial",
+    "avatar": "🎶",
+    "text": "Fale bem ou fale mal, mas fale de mim! Aaaaahhhhhh! Agora segura esse falsete!",
     "redactedWords": [
-      "Chico,",
-      "quiseres,",
-      "apaixonar...",
-      "fumar",
-      "esquina!"
+      "bem",
+      "mal,",
+      "mim!",
+      "falsete!"
     ],
     "clues": [
-      "Um dos maiores assuntos da cultura pop e memes do Brasil em setembro de 2023.",
-      "Começou como uma declaração romântica em ritmo de bossa nova e terminou em leitura de carta ao vivo na TV.",
-      "A música citava um bar no Rio de Janeiro e um carioca investidor.",
-      "Envolve Luísa Sonza e Chico Moedas."
+      "Começou criança no YouTube fazendo gritos agudíssimos tentando imitar Mariah Carey e Ariana Grande.",
+      "Cada vídeo virava meme instantâneo no Facebook e Twitter nos anos 2015-2018.",
+      "Famosa pelos 'falsetes' e parcerias com Deborah Albuquerque.",
+      "MC Melody."
     ]
   },
   {
     "id": 50,
-    "title": "O Amor Venceu / Brasil na Copa",
+    "title": "Carioca Puto na Chuva - Mostra sua força Brasil",
     "aliases": [
-      "sexta feira dia de maldade",
-      "dia de maldade"
+      "carioca puto na chuva",
+      "mostra sua forca brasil",
+      "alagamento rio"
     ],
-    "author": "Internet Brasileira",
-    "handle": "@sextou",
-    "avatar": "😈",
-    "text": "Hoje é sexta-feira, dia de maldade! Dia de ignorar a dieta, pedir pizza e dormir só amanhã!",
+    "author": "Cidadão Carioca",
+    "handle": "@rjtv",
+    "avatar": "🌧️",
+    "text": "Mostra tua força, Brasil! Olha essa porra alagada aqui na rua e o prefeito não faz nada!",
     "redactedWords": [
-      "sexta-feira,",
-      "maldade!",
-      "dieta,",
-      "pizza",
-      "amanhã!"
+      "força,",
+      "Brasil!",
+      "alagada",
+      "prefeito"
     ],
     "clues": [
-      "Frase clássica que bombou no Brasil a partir de 2016 sempre que chegava o fim da semana.",
-      "Costumava vir acompanhada de montagens com fotos antigas ou rostos sorrindo.",
-      "Celebra a chegada da sexta-feira.",
-      "Frase: 'Hoje é sexta-feira, dia de maldade!'."
+      "Vídeo clássico de um morador do Rio de Janeiro andando na enchente cantando o jingle da Copa ironicamente.",
+      "Combina revolta genuína com o humor ácido típico do carioca.",
+      "Canta 'Mostra tua força, Brasil' enquanto pisa na água.",
+      "Carioca puto na chuva."
     ]
+  },
+  {
+    "id": 51,
+    "title": "Cala boca Galvão",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 52,
+    "title": "Grávida de Taubaté",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 53,
+    "title": "Não sou capaz de opinar",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 54,
+    "title": "Que deselegante",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 55,
+    "title": "Bora Bill",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 56,
+    "title": "Caneta Azul",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 57,
+    "title": "Luva de Pedreiro / Receba",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 58,
+    "title": "Para nossa alegria",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 59,
+    "title": "Sanduíche-íche",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 60,
+    "title": "Lasier Martins levando choque na uva",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 61,
+    "title": "Taca-le pau nesse carrinho Marcos",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 62,
+    "title": "Que show da Xuxa é esse?",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 63,
+    "title": "Logo eu",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 64,
+    "title": "Nazaré Confusa",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 65,
+    "title": "Acorda, Pedrinho!",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 66,
+    "title": "Bambam / Hora do Show / BIRLL",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 67,
+    "title": "Cachorro Caramelo na nota de 200",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 68,
+    "title": "Canarinho Pistola",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 69,
+    "title": "Irineu, você não sabe nem eu",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 70,
+    "title": "Já acabou, Jéssica?",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 71,
+    "title": "Sabe de nada, inocente!",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 72,
+    "title": "Senhora! Volta aqui, senhora!",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 73,
+    "title": "Fica, vai ter bolo!",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 74,
+    "title": "O miserável é um gênio",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 75,
+    "title": "Hoje não, Faro!",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 76,
+    "title": "Isso a Globo não mostra",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
+  },
+  {
+    "id": 77,
+    "title": "Senta lá, Cláudia!",
+    "aliases": [],
+    "distractorOnly": true,
+    "author": "",
+    "handle": "",
+    "avatar": "",
+    "text": "",
+    "redactedWords": [],
+    "clues": []
   }
 ]
