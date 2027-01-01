@@ -458,10 +458,9 @@
     <div class="modal">
       <h2>como jogar</h2>
       <ul>
-        <li>Todo dia à meia-noite um único post ou meme viral brasileiro fica disponível.</li>
-        <li>Algumas palavras começam ocultas por tarjas pretas. Descubra qual é o post em até <strong>5 tentativas</strong>.</li>
-        <li>Cada palpite errado abre uma nova dica e revela parte do texto oculto.</li>
-        <li>Volte no dia seguinte para um novo desafio.</li>
+        <li>Um post aparece com algumas palavras ocultas por tarjas pretas. Descubra qual é o post em até <strong>5 tentativas</strong>.</li>
+        <li>Cada palpite errado abre uma nova dica.</li>
+        <li>Há um novo post todo dia à meia-noite.</li>
       </ul>
       <button type="button" class="modal-close" onclick="closeModal('modal-how')">jogar</button>
     </div>
@@ -520,7 +519,6 @@
       const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
       const startOfYear = new Date(now.getFullYear(), 0, 1);
 
-      // Dia do ano de 1 a 366
       const dayOfYear = Math.floor((todayMidnight - startOfYear) / (1000 * 60 * 60 * 24)) + 1;
       const dateKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 
@@ -577,7 +575,7 @@
       document.getElementById("puzzle-label").textContent = `Post do Dia #${dayOfYear} • ${formattedDate}`;
       document.getElementById("attempts-label").textContent = `Tentativas: ${state.guesses.length}/${MAX_GUESSES}`;
 
-      if (isOver || wrongCount >= 3) {
+      if (isOver) {
         document.getElementById("post-avatar").textContent = currentPost.avatar;
         document.getElementById("post-author").textContent = currentPost.author;
         document.getElementById("post-handle").textContent = currentPost.handle;
@@ -587,28 +585,17 @@
         document.getElementById("post-handle").textContent = "@censurado";
       }
 
+      // Mantém todas as palavras censuradas cobertas durante o jogo; revela tudo apenas ao finalizar
       const words = currentPost.text.split(" ");
-      const totalRedacted = currentPost.redactedWords.length;
-      const wordsToKeepHidden = isOver
-        ? 0
-        : Math.max(1, totalRedacted - wrongCount);
-
-      let hiddenCounter = 0;
       const formattedWords = words.map(word => {
         const cleanWord = word.replace(/[.,!?"]/g, "");
         const isTarget = currentPost.redactedWords.some(rw => normalize(rw) === normalize(cleanWord));
 
         if (!isTarget) return word;
 
-        hiddenCounter++;
-        if (isOver) {
-          return `<span class="revealed">${word}</span>`;
-        }
-        if (hiddenCounter <= wordsToKeepHidden) {
-          return `<span class="redacted">${word}</span>`;
-        } else {
-          return `<span class="revealed">${word}</span>`;
-        }
+        return isOver
+          ? `<span class="revealed">${word}</span>`
+          : `<span class="redacted">${word}</span>`;
       });
 
       document.getElementById("post-text").innerHTML = formattedWords.join(" ");
