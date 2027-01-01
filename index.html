@@ -232,30 +232,93 @@
     }
 
     .section-box {
-      margin-top: 1.25rem;
+      margin-top: 1.35rem;
     }
 
     .section-box h2 {
       font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
+      text-transform: lowercase;
+      letter-spacing: 0.04em;
       color: var(--muted);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.6rem;
+      font-weight: 700;
     }
 
-    .clue-list, .guess-list {
+    /* Estilo fiel ao Postle original para os slots de dicas */
+    .clue-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .clue-slot {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+      padding: 0.65rem 0.9rem;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #fafafa;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .clue-slot.unlocked {
+      background: #ffffff;
+      border-color: #cccccc;
+    }
+
+    .clue-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: #e4e4e7;
+      color: #52525b;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .clue-slot.unlocked .clue-num {
+      background: var(--fg);
+      color: #ffffff;
+    }
+
+    .clue-content {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+      min-width: 0;
+    }
+
+    .clue-label {
+      font-size: 0.75rem;
+      text-transform: lowercase;
+      color: var(--muted);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .clue-value {
+      font-size: 0.95rem;
+      color: var(--fg);
+      font-weight: 500;
+    }
+
+    .clue-slot.locked .clue-value {
+      color: #9ca3af;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 0.88rem;
+    }
+
+    .guess-list {
       list-style: none;
       display: flex;
       flex-direction: column;
       gap: 0.45rem;
-    }
-
-    .clue-item {
-      background: #f4f4f5;
-      border-left: 3px solid var(--fg);
-      padding: 0.6rem 0.85rem;
-      border-radius: 4px;
-      font-size: 0.92rem;
     }
 
     .guess-item {
@@ -438,9 +501,9 @@
 
     <div id="result-area"></div>
 
-    <section class="section-box" id="clues-section" style="display: none;">
+    <section class="section-box" id="clues-section">
       <h2>dicas</h2>
-      <ul class="clue-list" id="clue-list"></ul>
+      <div class="clue-grid" id="clue-grid"></div>
     </section>
 
     <section class="section-box" id="guesses-section" style="display: none;">
@@ -459,7 +522,7 @@
       <h2>como jogar</h2>
       <ul>
         <li>Um post aparece com algumas palavras ocultas por tarjas pretas. Descubra qual é o post em até <strong>5 tentativas</strong>.</li>
-        <li>Cada palpite errado abre uma nova dica.</li>
+        <li>Cada palpite errado abre uma nova dica (ano, plataforma, autor e pista).</li>
         <li>Há um novo post todo dia à meia-noite.</li>
       </ul>
       <button type="button" class="modal-close" onclick="closeModal('modal-how')">jogar</button>
@@ -541,13 +604,52 @@
       return `${h}:${m}:${s}`;
     }
 
+    // Extrai ou infere ano, plataforma, autor e pista a partir dos dados existentes no posts.json
+    function getStructuredClues(post) {
+      if (post.year && post.platform && post.hint) {
+        return {
+          year: post.year,
+          platform: post.platform,
+          postedBy: `${post.author} (${post.handle})`,
+          hint: post.hint
+        };
+      }
+
+      const cluesText = (post.clues || []).join(" ");
+      const yearMatch = cluesText.match(/(19\d{2}|20\d{2})/);
+      const year = post.year || (yearMatch ? yearMatch[1] : "Anos 2010");
+
+      const platforms = [
+        ["Twitter", /twitter|tuíte|timeline|x/i],
+        ["YouTube", /youtube|vlog|ytpbr|clipe|canal/i],
+        ["TikTok / Reels", /tiktok|reels|áudio/i],
+        ["Twitch / Lives", /twitch|stream|live/i],
+        ["TV / Reality", /globo|tv|bbb|fazenda|pânico|programa|entrevista|debate|reportagem/i],
+        ["WhatsApp / Orkut", /whatsapp|zap|orkut|facebook|reddit/i]
+      ];
+      let platform = post.platform || "";
+      if (!platform) {
+        for (const [name, regex] of platforms) {
+          if (regex.test(cluesText)) {
+            platform = name;
+            break;
+          }
+        }
+        if (!platform) platform = "Internet Brasileira";
+      }
+
+      const postedBy = `${post.author} (${post.handle})`;
+      const hint = post.hint || (post.clues && post.clues.length >= 2 ? post.clues[1] : (post.clues[0] || "Clássico viral da internet brasileira"));
+
+      return { year, platform, postedBy, hint };
+    }
+
     async function loadPostsAndStart() {
       try {
         const response = await fetch("posts.json", { cache: "no-store" });
         if (!response.ok) throw new Error("Falha ao carregar posts.json");
         ALL_ENTRIES = await response.json();
 
-        // Filtra apenas os posts jogáveis para o sorteio diário (mantém distratores apenas no autocomplete)
         PLAYABLE_POSTS = ALL_ENTRIES.filter(item => !item.distractorOnly);
 
         const { dayOfYear, dateKey } = getTodayInfo();
@@ -589,7 +691,6 @@
         document.getElementById("post-handle").textContent = "@censurado";
       }
 
-      // Mantém todas as palavras censuradas cobertas durante o jogo; revela apenas ao finalizar
       const words = currentPost.text.split(" ");
       const formattedWords = words.map(word => {
         const cleanWord = word.replace(/[.,!?"]/g, "");
@@ -609,22 +710,55 @@
       inputEl.disabled = isOver;
       btnEl.disabled = isOver;
 
-      const cluesToShow = isOver ? currentPost.clues.length : Math.min(wrongCount, currentPost.clues.length);
-      const cluesSection = document.getElementById("clues-section");
-      const clueList = document.getElementById("clue-list");
-      clueList.innerHTML = "";
-
-      if (cluesToShow > 0) {
-        cluesSection.style.display = "block";
-        for (let i = 0; i < cluesToShow; i++) {
-          const li = document.createElement("li");
-          li.className = "clue-item";
-          li.textContent = `Dica ${i + 1}: ${currentPost.clues[i]}`;
-          clueList.appendChild(li);
+      // Renderiza os 4 slots de dica no formato fiel ao Postle original
+      const structured = getStructuredClues(currentPost);
+      const clueSlots = [
+        {
+          num: 1,
+          label: "ano",
+          unlockAfter: 1,
+          lockedText: "após 1 erro",
+          value: structured.year
+        },
+        {
+          num: 2,
+          label: "plataforma",
+          unlockAfter: 2,
+          lockedText: "após 2 erros",
+          value: structured.platform
+        },
+        {
+          num: 3,
+          label: "postado por",
+          unlockAfter: 3,
+          lockedText: "após 3 erros",
+          value: structured.postedBy
+        },
+        {
+          num: 4,
+          label: "dica",
+          unlockAfter: 4,
+          lockedText: "após 4 erros",
+          value: structured.hint
         }
-      } else {
-        cluesSection.style.display = "none";
-      }
+      ];
+
+      const clueGrid = document.getElementById("clue-grid");
+      clueGrid.innerHTML = "";
+
+      clueSlots.forEach(slot => {
+        const unlocked = isOver || wrongCount >= slot.unlockAfter;
+        const div = document.createElement("div");
+        div.className = `clue-slot ${unlocked ? "unlocked" : "locked"}`;
+        div.innerHTML = `
+          <div class="clue-num">${slot.num}</div>
+          <div class="clue-content">
+            <span class="clue-label">${slot.label}</span>
+            <span class="clue-value">${unlocked ? slot.value : slot.lockedText}</span>
+          </div>
+        `;
+        clueGrid.appendChild(div);
+      });
 
       const guessesSection = document.getElementById("guesses-section");
       const guessList = document.getElementById("guess-list");
@@ -735,7 +869,6 @@ ${squares}`;
         return;
       }
 
-      // Busca tanto nos 50 jogáveis quanto nos 27 títulos distratores
       const matches = ALL_ENTRIES.filter(p =>
         normalize(p.title).includes(val) || (p.aliases && p.aliases.some(a => normalize(a).includes(val)))
       );
