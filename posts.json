@@ -1,26 +1,28 @@
 [
   {
     "id": 1,
-    "title": "Felipe Neto - Gula Gula",
+    "title": "Felipe Neto - Ceia de Natal no Gula Gula",
     "aliases": [
       "felipe neto gula gula",
       "gula gula",
       "felipe neto",
-      "pao de mel gula gula"
+      "ceia de natal gula gula",
+      "ifood gula gula"
     ],
     "author": "Felipe Neto",
     "handle": "@felipeneto",
     "avatar": "🦉",
-    "year": "2019",
-    "platform": "Twitter",
-    "hint": "Reclamação de delivery de um restaurante carioca famoso pelo pão de mel que virou copypasta.",
-    "text": "Gente, acabei de pedir um delivery do Gula Gula e veio tudo revirado. Um absurdo pagar caro num restaurante desses pra receber comida assim.",
+    "year": "2023",
+    "platform": "X (Twitter)",
+    "hint": "Pedido de R$ 1.232,90 feito às 19h27 no dia 25 de dezembro em um restaurante fechado.",
+    "text": "Oi @iFood quero saber se é assim q vcs trabalham. Fiz pedido no Gula-Gula 19:27. Foi informado q levaria 100 minutos. Ok, é Natal, tudo bem. Passaram 2 HORAS E 20 MINUTOS e o pedido segue como “preparando”.",
     "redactedWords": [
-      "delivery",
-      "Gula",
-      "Gula",
-      "revirado.",
-      "restaurante"
+      "@iFood",
+      "Gula-Gula",
+      "19:27.",
+      "100",
+      "Natal,",
+      "“preparando”."
     ]
   },
   {
@@ -187,26 +189,28 @@
   },
   {
     "id": 9,
-    "title": "Away de Petrópolis - Gil Brother",
+    "title": "Gil Brother Away - Criado a leite com pera",
     "aliases": [
       "gil brother",
       "away",
       "away de petropolis",
-      "moro na favela"
+      "leite com pera",
+      "ovomaltino"
     ],
     "author": "Gil Brother Away",
     "handle": "@awaypetropolis",
     "avatar": "🤬",
     "year": "2011",
-    "platform": "YouTube",
-    "hint": "Ex-integrante do Hermes e Renato que popularizou o xingamento 'leite com pera'.",
-    "text": "Eu moro na favela, porra! Você acha que eu tenho cara de otário, seu leite com pera criado a ovomaltino?",
+    "platform": "YouTube / MTV",
+    "hint": "Ex-integrante do Hermes e Renato famoso por esbravejar 'morô, porra?!' e chamar os outros de 'criado a leite com pera'.",
+    "text": "Para com essa porra aí meu irmão, porra eu não sou nenhum babaca não! Esses alunos criado a leite com pera, a ovomaltino, a pão com mortadela!",
     "redactedWords": [
-      "favela,",
-      "otário,",
+      "babaca",
+      "alunos",
       "leite",
-      "pera",
-      "ovomaltino?"
+      "pera,",
+      "ovomaltino,",
+      "mortadela!"
     ]
   },
   {
@@ -244,7 +248,7 @@
     "handle": "@monark",
     "avatar": "🎙️",
     "year": "2023",
-    "platform": "Podcast / Twitter",
+    "platform": "Podcast / X (Twitter)",
     "hint": "Clipe de podcast que virou áudio de reação para teorias da conspiração com o grito 'Acorda, cara!'.",
     "text": "Acorda, cara! Acorda! Vocês não estão vendo o que tá acontecendo! Eu sou mais louco que todos vocês!",
     "redactedWords": [
@@ -1069,7 +1073,7 @@
     "handle": "@chicomoedas",
     "avatar": "♒",
     "year": "2023",
-    "platform": "Instagram / Twitter",
+    "platform": "Instagram / X (Twitter)",
     "hint": "Pedido de desculpas que virou meme sobre signos envolvendo o ex-namorado de Luísa Sonza.",
     "text": "Eu tentei! Não fui moleque com você, mas sou aquariano nato e não nasci pra ficar preso!",
     "redactedWords": [
