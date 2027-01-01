@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POSTLE BR — O post viral brasileiro do dia</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #666666;
+      --border: #e2e2e2;
+      --card-bg: #fafafa;
+      --accent: #111111;
+      --accent-fg: #ffffff;
+      --redact-bg: #111111;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--fg);
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.4rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.25rem;
+      font-size: 0.85rem;
+    }
+
+    nav button {
+      background: none;
+      border: none;
+      color: var(--muted);
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 0.85rem;
+      padding: 0.2rem;
+    }
+
+    nav button:hover {
+      color: var(--fg);
+    }
+
+    main {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+      flex: 1;
+    }
+
+    .post-meta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 0.6rem;
+    }
+
+    .day-pill {
+      background: #f4f4f5;
+      color: var(--fg);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.78rem;
+    }
+
+    .post-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+    }
+
+    .post-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .avatar {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #d4d4d8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #52525b;
+      font-size: 1.15rem;
+    }
+
+    .author-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .post-body {
+      font-size: 1.15rem;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .redacted {
+      display: inline-block;
+      background-color: var(--redact-bg);
+      color: transparent;
+      border-radius: 3px;
+      padding: 0 3px;
+      user-select: none;
+      line-height: 1.15;
+      vertical-align: baseline;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .revealed {
+      background-color: #fef08a;
+      color: var(--fg);
+      border-radius: 3px;
+      padding: 0 3px;
+    }
+
+    .prompt-label {
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .guess-form {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+      position: relative;
+    }
+
+    .autocomplete-wrapper {
+      position: relative;
+      flex: 1;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      font-size: 1rem;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    input[type="text"]:focus {
+      border-color: var(--fg);
+    }
+
+    input[type="text"]:disabled {
+      background: #f4f4f5;
+      cursor: not-allowed;
+    }
+
+    button.primary {
+      background: var(--accent);
+      color: var(--accent-fg);
+      border: none;
+      border-radius: 8px;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button.primary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .autocomplete-list {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: #fff;
+      border: 1px solid var(--border);
+      border-top: none;
+      border-radius: 0 0 8px 8px;
+      max-height: 200px;
+      overflow-y: auto;
+      z-index: 20;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .autocomplete-item {
+      padding: 0.65rem 0.9rem;
+      cursor: pointer;
+      font-size: 0.92rem;
+      border-bottom: 1px solid #f4f4f5;
+    }
+
+    .autocomplete-item:hover {
+      background: #f4f4f5;
+    }
+
+    .section-box {
+      margin-top: 1.25rem;
+    }
+
+    .section-box h2 {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .clue-list, .guess-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .clue-item {
+      background: #f4f4f5;
+      border-left: 3px solid var(--fg);
+      padding: 0.6rem 0.85rem;
+      border-radius: 4px;
+      font-size: 0.92rem;
+    }
+
+    .guess-item {
+      padding: 0.55rem 0.85rem;
+      border-radius: 6px;
+      font-size: 0.92rem;
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .guess-item.wrong {
+      border-color: #fecaca;
+      background: #fef2f2;
+      color: #991b1b;
+    }
+
+    .guess-item.correct {
+      border-color: #bbf7d0;
+      background: #f0fdf4;
+      color: #166534;
+      font-weight: 600;
+    }
+
+    .result-banner {
+      margin-top: 1.25rem;
+      padding: 1.1rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card-bg);
+      text-align: center;
+    }
+
+    .result-banner h3 {
+      margin-bottom: 0.35rem;
+      font-size: 1.15rem;
+    }
+
+    .result-banner p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 0.65rem;
+    }
+
+    .countdown-box {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 0.9rem;
+    }
+
+    .share-actions {
+      display: flex;
+      justify-content: center;
+      gap: 0.6rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      z-index: 50;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: #fff;
+      border-radius: 12px;
+      width: 100%;
+      max-width: 440px;
+      padding: 1.5rem;
+      max-height: 85vh;
+      overflow-y: auto;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+    }
+
+    .modal h2 {
+      font-size: 1.2rem;
+      margin-bottom: 0.85rem;
+      text-transform: lowercase;
+    }
+
+    .modal ul {
+      padding-left: 1.2rem;
+      margin-bottom: 1.2rem;
+      font-size: 0.95rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      text-align: center;
+      margin-bottom: 1.25rem;
+    }
+
+    .stat-box {
+      background: #f4f4f5;
+      padding: 0.65rem 0.25rem;
+      border-radius: 8px;
+    }
+
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      display: block;
+    }
+
+    .stat-lbl {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+
+    .modal-close {
+      width: 100%;
+      padding: 0.65rem;
+      background: var(--fg);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>POSTLE BR</h1>
+    <nav>
+      <button type="button" onclick="openModal('modal-how')">como jogar</button>
+      <button type="button" onclick="openModal('modal-stats')">estatísticas</button>
+    </nav>
+  </header>
+
+  <main>
+    <div class="post-meta-bar">
+      <span class="day-pill" id="puzzle-label">Post do Dia</span>
+      <span id="attempts-label">Tentativas: 0/5</span>
+    </div>
+
+    <article class="post-card">
+      <div class="post-header">
+        <div class="avatar" id="post-avatar">?</div>
+        <div class="author-info">
+          <strong id="post-author">Autor censurado</strong>
+          <span id="post-handle" style="font-size: 0.85rem; color: var(--muted);">@censurado</span>
+        </div>
+      </div>
+      <div class="post-body" id="post-text">Carregando o post do dia...</div>
+    </article>
+
+    <label class="prompt-label" for="guess-input">qual post é esse?</label>
+    <form class="guess-form" id="guess-form" autocomplete="off">
+      <div class="autocomplete-wrapper">
+        <input type="text" id="guess-input" placeholder="Digite o meme, frase ou autor..." disabled />
+        <div class="autocomplete-list" id="autocomplete-list" style="display: none;"></div>
+      </div>
+      <button type="submit" class="primary" id="guess-btn" disabled>palpitar</button>
+    </form>
+
+    <div id="result-area"></div>
+
+    <section class="section-box" id="clues-section" style="display: none;">
+      <h2>dicas</h2>
+      <ul class="clue-list" id="clue-list"></ul>
+    </section>
+
+    <section class="section-box" id="guesses-section" style="display: none;">
+      <h2>seus palpites</h2>
+      <ul class="guess-list" id="guess-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    Inspirado no Postle de J.B. Exte &bull; Um novo post brasileiro todo dia à meia-noite
+  </footer>
+
+  <!-- Modal Como Jogar -->
+  <div class="modal-backdrop" id="modal-how" onclick="if(event.target===this) closeModal('modal-how')">
+    <div class="modal">
+      <h2>como jogar</h2>
+      <ul>
+        <li>Todo dia à meia-noite um único post ou meme viral brasileiro fica disponível.</li>
+        <li>Algumas palavras começam ocultas por tarjas pretas. Descubra qual é o post em até <strong>5 tentativas</strong>.</li>
+        <li>Cada palpite errado abre uma nova dica e revela parte do texto oculto.</li>
+        <li>Volte no dia seguinte para um novo desafio.</li>
+      </ul>
+      <button type="button" class="modal-close" onclick="closeModal('modal-how')">jogar</button>
+    </div>
+  </div>
+
+  <!-- Modal Estatísticas -->
+  <div class="modal-backdrop" id="modal-stats" onclick="if(event.target===this) closeModal('modal-stats')">
+    <div class="modal">
+      <h2>estatísticas</h2>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-num" id="stat-played">0</span>
+          <span class="stat-lbl">jogados</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="stat-won">0</span>
+          <span class="stat-lbl">vitórias</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="stat-streak">0</span>
+          <span class="stat-lbl">sequência</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-num" id="stat-best">0</span>
+          <span class="stat-lbl">recorde</span>
+        </div>
+      </div>
+      <button type="button" class="modal-close" onclick="closeModal('modal-stats')">fechar</button>
+    </div>
+  </div>
+
+  <script>
+    const MAX_GUESSES = 5;
+    let POSTS = [];
+    let currentPost = null;
+    let countdownTimer = null;
+
+    let state = {
+      guesses: [],
+      status: "playing"
+    };
+
+    let stats = JSON.parse(localStorage.getItem("postle_br_daily_stats") || '{"played":0,"won":0,"streak":0,"best":0,"history":{}}');
+
+    function normalize(str) {
+      return str
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[̀-ͯ]/g, "")
+        .replace(/[^a-z0-9\s]/g, "")
+        .trim();
+    }
+
+    function getTodayInfo() {
+      const now = new Date();
+      const todayMidnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const startOfYear = new Date(now.getFullYear(), 0, 1);
+
+      // Dia do ano de 1 a 366
+      const dayOfYear = Math.floor((todayMidnight - startOfYear) / (1000 * 60 * 60 * 24)) + 1;
+      const dateKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+
+      return {
+        dayOfYear,
+        dateKey,
+        formattedDate: todayMidnight.toLocaleDateString("pt-BR")
+      };
+    }
+
+    function getTimeUntilMidnight() {
+      const now = new Date();
+      const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+      const diff = tomorrow - now;
+
+      const h = String(Math.floor(diff / (1000 * 60 * 60))).padStart(2, "0");
+      const m = String(Math.floor((diff / (1000 * 60)) % 60)).padStart(2, "0");
+      const s = String(Math.floor((diff / 1000) % 60)).padStart(2, "0");
+      return `${h}:${m}:${s}`;
+    }
+
+    async function loadPostsAndStart() {
+      try {
+        const response = await fetch("posts.json", { cache: "no-store" });
+        if (!response.ok) throw new Error("Falha ao carregar posts.json");
+        POSTS = await response.json();
+
+        const { dayOfYear, dateKey } = getTodayInfo();
+        const index = (dayOfYear - 1) % POSTS.length;
+        currentPost = POSTS[index];
+
+        const saved = stats.history[dateKey];
+        if (saved) {
+          state = { guesses: saved.guesses, status: saved.status };
+        } else {
+          state = { guesses: [], status: "playing" };
+        }
+
+        render();
+      } catch (err) {
+        document.getElementById("post-text").textContent =
+          "Erro ao carregar posts.json. Certifique-se de que index.html e posts.json estão na mesma pasta e sendo servidos via HTTP (ex: GitHub Pages ou Live Server).";
+        console.error(err);
+      }
+    }
+
+    function render() {
+      if (!currentPost) return;
+
+      const { dayOfYear, formattedDate } = getTodayInfo();
+      const wrongCount = state.guesses.filter(g => !g.correct).length;
+      const isOver = state.status !== "playing";
+
+      document.getElementById("puzzle-label").textContent = `Post do Dia #${dayOfYear} • ${formattedDate}`;
+      document.getElementById("attempts-label").textContent = `Tentativas: ${state.guesses.length}/${MAX_GUESSES}`;
+
+      if (isOver || wrongCount >= 3) {
+        document.getElementById("post-avatar").textContent = currentPost.avatar;
+        document.getElementById("post-author").textContent = currentPost.author;
+        document.getElementById("post-handle").textContent = currentPost.handle;
+      } else {
+        document.getElementById("post-avatar").textContent = "?";
+        document.getElementById("post-author").textContent = "Autor oculto";
+        document.getElementById("post-handle").textContent = "@censurado";
+      }
+
+      const words = currentPost.text.split(" ");
+      const totalRedacted = currentPost.redactedWords.length;
+      const wordsToKeepHidden = isOver
+        ? 0
+        : Math.max(1, totalRedacted - wrongCount);
+
+      let hiddenCounter = 0;
+      const formattedWords = words.map(word => {
+        const cleanWord = word.replace(/[.,!?"]/g, "");
+        const isTarget = currentPost.redactedWords.some(rw => normalize(rw) === normalize(cleanWord));
+
+        if (!isTarget) return word;
+
+        hiddenCounter++;
+        if (isOver) {
+          return `<span class="revealed">${word}</span>`;
+        }
+        if (hiddenCounter <= wordsToKeepHidden) {
+          return `<span class="redacted">${word}</span>`;
+        } else {
+          return `<span class="revealed">${word}</span>`;
+        }
+      });
+
+      document.getElementById("post-text").innerHTML = formattedWords.join(" ");
+
+      const inputEl = document.getElementById("guess-input");
+      const btnEl = document.getElementById("guess-btn");
+      inputEl.disabled = isOver;
+      btnEl.disabled = isOver;
+
+      const cluesToShow = isOver ? currentPost.clues.length : Math.min(wrongCount, currentPost.clues.length);
+      const cluesSection = document.getElementById("clues-section");
+      const clueList = document.getElementById("clue-list");
+      clueList.innerHTML = "";
+
+      if (cluesToShow > 0) {
+        cluesSection.style.display = "block";
+        for (let i = 0; i < cluesToShow; i++) {
+          const li = document.createElement("li");
+          li.className = "clue-item";
+          li.textContent = `Dica ${i + 1}: ${currentPost.clues[i]}`;
+          clueList.appendChild(li);
+        }
+      } else {
+        cluesSection.style.display = "none";
+      }
+
+      const guessesSection = document.getElementById("guesses-section");
+      const guessList = document.getElementById("guess-list");
+      guessList.innerHTML = "";
+
+      if (state.guesses.length > 0) {
+        guessesSection.style.display = "block";
+        state.guesses.forEach(g => {
+          const li = document.createElement("li");
+          li.className = `guess-item ${g.correct ? "correct" : "wrong"}`;
+          li.innerHTML = `<span>${g.text}</span><span>${g.correct ? "✅" : "❌"}</span>`;
+          guessList.appendChild(li);
+        });
+      } else {
+        guessesSection.style.display = "none";
+      }
+
+      const resultArea = document.getElementById("result-area");
+      if (countdownTimer) {
+        clearInterval(countdownTimer);
+        countdownTimer = null;
+      }
+
+      if (isOver) {
+        resultArea.innerHTML = `
+          <div class="result-banner">
+            <h3>${state.status === "won" ? "🎉 Você acertou!" : "😅 Não foi dessa vez!"}</h3>
+            <p>O post de hoje era: <strong>${currentPost.title}</strong> (${currentPost.author})</p>
+            <div class="countdown-box">Próximo post em: <span id="midnight-timer">${getTimeUntilMidnight()}</span></div>
+            <div class="share-actions">
+              <button type="button" class="primary" onclick="copyResult()">copiar resultado</button>
+            </div>
+          </div>
+        `;
+        countdownTimer = setInterval(() => {
+          const timerEl = document.getElementById("midnight-timer");
+          if (timerEl) timerEl.textContent = getTimeUntilMidnight();
+        }, 1000);
+      } else {
+        resultArea.innerHTML = "";
+      }
+
+      updateStatsUI();
+    }
+
+    function checkGuess(rawInput) {
+      if (!currentPost || state.status !== "playing") return;
+      const cleaned = normalize(rawInput);
+      if (!cleaned) return;
+
+      const validAnswers = [currentPost.title, ...currentPost.aliases].map(normalize);
+
+      const isCorrect = validAnswers.some(ans =>
+        ans === cleaned || (cleaned.length >= 5 && (ans.includes(cleaned) || cleaned.includes(ans)))
+      );
+
+      state.guesses.push({ text: rawInput.trim(), correct: isCorrect });
+
+      if (isCorrect) {
+        state.status = "won";
+        recordGameEnd(true);
+      } else if (state.guesses.length >= MAX_GUESSES) {
+        state.status = "lost";
+        recordGameEnd(false);
+      }
+
+      document.getElementById("guess-input").value = "";
+      document.getElementById("autocomplete-list").style.display = "none";
+      render();
+    }
+
+    function recordGameEnd(won) {
+      const { dateKey } = getTodayInfo();
+      if (!stats.history[dateKey]) {
+        stats.played += 1;
+        if (won) {
+          stats.won += 1;
+          stats.streak += 1;
+          if (stats.streak > stats.best) stats.best = stats.streak;
+        } else {
+          stats.streak = 0;
+        }
+      }
+      stats.history[dateKey] = { guesses: state.guesses, status: state.status };
+      localStorage.setItem("postle_br_daily_stats", JSON.stringify(stats));
+    }
+
+    function copyResult() {
+      const { dayOfYear } = getTodayInfo();
+      const squares = state.guesses.map(g => (g.correct ? "🟩" : "⬛")).join("");
+      const score = state.status === "won" ? `${state.guesses.length}/${MAX_GUESSES}` : `X/${MAX_GUESSES}`;
+      const shareText = `POSTLE BR #${dayOfYear} (${score})
+${squares}`;
+
+      navigator.clipboard.writeText(shareText).then(() => {
+        alert("Resultado copiado para a área de transferência!");
+      });
+    }
+
+    const inputEl = document.getElementById("guess-input");
+    const autoList = document.getElementById("autocomplete-list");
+
+    inputEl.addEventListener("input", () => {
+      const val = normalize(inputEl.value);
+      autoList.innerHTML = "";
+      if (val.length < 2 || POSTS.length === 0) {
+        autoList.style.display = "none";
+        return;
+      }
+
+      const matches = POSTS.filter(p =>
+        normalize(p.title).includes(val) || p.aliases.some(a => normalize(a).includes(val))
+      );
+
+      if (matches.length === 0) {
+        autoList.style.display = "none";
+        return;
+      }
+
+      matches.forEach(m => {
+        const div = document.createElement("div");
+        div.className = "autocomplete-item";
+        div.textContent = m.title;
+        div.onclick = () => {
+          inputEl.value = m.title;
+          autoList.style.display = "none";
+          checkGuess(m.title);
+        };
+        autoList.appendChild(div);
+      });
+
+      autoList.style.display = "block";
+    });
+
+    document.getElementById("guess-form").addEventListener("submit", e => {
+      e.preventDefault();
+      checkGuess(inputEl.value);
+    });
+
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function updateStatsUI() {
+      document.getElementById("stat-played").textContent = stats.played;
+      document.getElementById("stat-won").textContent = stats.won;
+      document.getElementById("stat-streak").textContent = stats.streak;
+      document.getElementById("stat-best").textContent = stats.best;
+    }
+
+    loadPostsAndStart();
+  </script>
+</body>
+</html>
